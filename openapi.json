@@ -1,0 +1,1584 @@
+{
+    "openapi": "3.1.0",
+    "info": {
+        "title": "Tools Directory API",
+        "version": "1",
+        "description": "Free calculators and converters. Each endpoint runs the same code as the tool page. No key needed; 60 requests a minute and about 2,000 a day per address. Guides: https://directory.milunir.com/docs/"
+    },
+    "jsonSchemaDialect": "https://json-schema.org/draft/2020-12/schema",
+    "servers": [
+        {
+            "url": "https://api.tools-directory.workers.dev"
+        }
+    ],
+    "externalDocs": {
+        "url": "https://directory.milunir.com/docs/"
+    },
+    "paths": {
+        "/v1/tools": {
+            "get": {
+                "operationId": "listTools",
+                "summary": "List every tool the API runs",
+                "responses": {
+                    "200": {
+                        "description": "The tools",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "object",
+                                    "properties": {
+                                        "tools": {
+                                            "type": "array",
+                                            "items": {
+                                                "$ref": "#/components/schemas/ToolSummary"
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/v1/tools/{slug}": {
+            "get": {
+                "operationId": "getTool",
+                "summary": "One tool: its inputs (JSON Schema), outputs and modes",
+                "parameters": [
+                    {
+                        "name": "slug",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string",
+                            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "The tool",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/v1/tools/ascii-art-generator": {
+            "post": {
+                "operationId": "ascii_art_generator",
+                "summary": "ASCII Art Generator",
+                "description": "Turn a word into 5-line block letters drawn with #, * or @, or wrap lines in a centered banner with a hash, star, equals or +-| border, ready to paste. Web page: https://directory.milunir.com/text-tools/fancy-text/ascii-art-generator/",
+                "tags": [
+                    "tools"
+                ],
+                "requestBody": {
+                    "required": false,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "inputs": {
+                                        "type": "object",
+                                        "properties": {
+                                            "mode": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "text",
+                                                    "banner"
+                                                ],
+                                                "description": "Mode",
+                                                "default": "text"
+                                            },
+                                            "text": {
+                                                "type": "string",
+                                                "description": "Text. Up to 40 characters. Letters A to Z, digits and ! ? . - are drawn.",
+                                                "default": "Hello"
+                                            },
+                                            "fill": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "#",
+                                                    "*",
+                                                    "@",
+                                                    "letter"
+                                                ],
+                                                "description": "Draw with",
+                                                "default": "#"
+                                            },
+                                            "banner_text": {
+                                                "type": "string",
+                                                "description": "Banner text. Each line is centered inside the box.",
+                                                "default": "Build 2.4.1"
+                                            },
+                                            "border": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "#",
+                                                    "*",
+                                                    "=",
+                                                    "box"
+                                                ],
+                                                "description": "Border",
+                                                "default": "#"
+                                            },
+                                            "padding": {
+                                                "type": "integer",
+                                                "minimum": 0,
+                                                "maximum": 6,
+                                                "description": "Space beside text",
+                                                "default": 2
+                                            }
+                                        },
+                                        "additionalProperties": false
+                                    }
+                                },
+                                "additionalProperties": false
+                            },
+                            "example": {
+                                "inputs": {
+                                    "mode": "text",
+                                    "text": "HI",
+                                    "fill": "#"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "The result",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RunResult"
+                                }
+                            }
+                        }
+                    },
+                    "400": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/v1/tools/case-converter": {
+            "post": {
+                "operationId": "case_converter",
+                "summary": "Case Converter",
+                "description": "Change text to UPPER, lower, Title or Sentence case, or to camelCase, PascalCase, snake_case, kebab-case and CONSTANT_CASE for code names. Web page: https://directory.milunir.com/text-tools/text-formatting/case-converter/",
+                "tags": [
+                    "tools"
+                ],
+                "requestBody": {
+                    "required": false,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "inputs": {
+                                        "type": "object",
+                                        "properties": {
+                                            "text": {
+                                                "type": "string",
+                                                "description": "Your text"
+                                            },
+                                            "case_style": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "upper",
+                                                    "lower",
+                                                    "title",
+                                                    "sentence",
+                                                    "camel",
+                                                    "pascal",
+                                                    "snake",
+                                                    "kebab",
+                                                    "constant",
+                                                    "alternating"
+                                                ],
+                                                "description": "Convert to",
+                                                "default": "upper"
+                                            }
+                                        },
+                                        "additionalProperties": false,
+                                        "required": [
+                                            "text"
+                                        ]
+                                    }
+                                },
+                                "additionalProperties": false
+                            },
+                            "example": {
+                                "inputs": {
+                                    "text": "the lord of the rings",
+                                    "case_style": "title"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "The result",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RunResult"
+                                }
+                            }
+                        }
+                    },
+                    "400": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/v1/tools/duplicate-remover": {
+            "post": {
+                "operationId": "duplicate_remover",
+                "summary": "Duplicate Remover",
+                "description": "Remove duplicate lines or repeated words from any text and keep the first copy in its original order, with optional case matching and blank-line cleanup. Web page: https://directory.milunir.com/text-tools/text-formatting/duplicate-remover/",
+                "tags": [
+                    "tools"
+                ],
+                "requestBody": {
+                    "required": false,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "inputs": {
+                                        "type": "object",
+                                        "properties": {
+                                            "mode": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "lines",
+                                                    "words"
+                                                ],
+                                                "description": "Mode",
+                                                "default": "lines"
+                                            },
+                                            "text": {
+                                                "type": "string",
+                                                "description": "Your text"
+                                            },
+                                            "match_case": {
+                                                "type": "boolean",
+                                                "description": "Match case (Apple and apple stay separate)",
+                                                "default": false
+                                            },
+                                            "trim_spaces": {
+                                                "type": "boolean",
+                                                "description": "Ignore spaces at line ends",
+                                                "default": true
+                                            },
+                                            "drop_blank": {
+                                                "type": "boolean",
+                                                "description": "Remove empty lines",
+                                                "default": false
+                                            }
+                                        },
+                                        "additionalProperties": false,
+                                        "required": [
+                                            "text"
+                                        ]
+                                    }
+                                },
+                                "additionalProperties": false
+                            },
+                            "example": {
+                                "inputs": {
+                                    "mode": "lines",
+                                    "text": "ana@example.com\nbo@example.com\nAna@example.com\nana@example.com\ncy@example.com"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "The result",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RunResult"
+                                }
+                            }
+                        }
+                    },
+                    "400": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/v1/tools/fancy-text-generator": {
+            "post": {
+                "operationId": "fancy_text_generator",
+                "summary": "Fancy Text Generator",
+                "description": "Turn plain words into 16 Unicode styles, from bold and cursive to upside down and zalgo. Each result is real characters you can paste into a bio. Web page: https://directory.milunir.com/text-tools/fancy-text/fancy-text-generator/",
+                "tags": [
+                    "tools"
+                ],
+                "requestBody": {
+                    "required": false,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "inputs": {
+                                        "type": "object",
+                                        "properties": {
+                                            "text": {
+                                                "type": "string",
+                                                "description": "Your text",
+                                                "default": "Hello world"
+                                            },
+                                            "style": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "bold",
+                                                    "italic",
+                                                    "cursive",
+                                                    "calligraphy",
+                                                    "gothic",
+                                                    "old_english",
+                                                    "bubble",
+                                                    "big",
+                                                    "small_caps",
+                                                    "tiny",
+                                                    "strikethrough",
+                                                    "underline",
+                                                    "upside_down",
+                                                    "mirror",
+                                                    "glitch",
+                                                    "zalgo"
+                                                ],
+                                                "description": "Main style. Shown large on top; every other style is listed below it.",
+                                                "default": "bold"
+                                            }
+                                        },
+                                        "additionalProperties": false
+                                    }
+                                },
+                                "additionalProperties": false
+                            },
+                            "example": {
+                                "inputs": {
+                                    "text": "Hello",
+                                    "style": "bold"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "The result",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RunResult"
+                                }
+                            }
+                        }
+                    },
+                    "400": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/v1/tools/find-and-replace": {
+            "post": {
+                "operationId": "find_and_replace",
+                "summary": "Find and Replace",
+                "description": "Replace words in pasted text by exact match, JavaScript regex with $1 capture groups, a list of old => new pairs, or many terms at once. Web page: https://directory.milunir.com/text-tools/text-formatting/find-and-replace/",
+                "tags": [
+                    "tools"
+                ],
+                "requestBody": {
+                    "required": false,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "inputs": {
+                                        "type": "object",
+                                        "properties": {
+                                            "mode": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "plain",
+                                                    "regex",
+                                                    "bulk"
+                                                ],
+                                                "description": "Mode",
+                                                "default": "plain"
+                                            },
+                                            "text": {
+                                                "type": "string",
+                                                "description": "Your text",
+                                                "default": "The colour of the cat matched the colour of the mat."
+                                            },
+                                            "find": {
+                                                "type": "string",
+                                                "description": "Find. One word or phrase per line; every line gets the same replacement.",
+                                                "default": "colour"
+                                            },
+                                            "pattern": {
+                                                "type": "string",
+                                                "description": "Pattern. A JavaScript regular expression, without the slashes.",
+                                                "default": "(\\w+) of the (\\w+)"
+                                            },
+                                            "pairs": {
+                                                "type": "string",
+                                                "description": "Find => replace, one per line",
+                                                "default": "colour => color\ncat => dog"
+                                            },
+                                            "replace": {
+                                                "type": "string",
+                                                "description": "Replace with",
+                                                "default": "color"
+                                            },
+                                            "match_case": {
+                                                "type": "boolean",
+                                                "description": "Match case",
+                                                "default": false
+                                            },
+                                            "whole_word": {
+                                                "type": "boolean",
+                                                "description": "Whole words only",
+                                                "default": false
+                                            },
+                                            "multiline": {
+                                                "type": "boolean",
+                                                "description": "^ and $ match each line",
+                                                "default": false
+                                            }
+                                        },
+                                        "additionalProperties": false
+                                    }
+                                },
+                                "additionalProperties": false
+                            },
+                            "example": {
+                                "inputs": {
+                                    "mode": "plain",
+                                    "text": "The cat sat on the cat mat.",
+                                    "find": "cat",
+                                    "replace": "dog"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "The result",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RunResult"
+                                }
+                            }
+                        }
+                    },
+                    "400": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/v1/tools/invisible-text-generator": {
+            "post": {
+                "operationId": "invisible_text_generator",
+                "summary": "Invisible Text Generator",
+                "description": "Make blank text from U+2800 or U+3164, build an invisible game name, or find and strip zero width characters such as U+200B from pasted text. Web page: https://directory.milunir.com/text-tools/fancy-text/invisible-text-generator/",
+                "tags": [
+                    "tools"
+                ],
+                "requestBody": {
+                    "required": false,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "inputs": {
+                                        "type": "object",
+                                        "properties": {
+                                            "mode": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "blank",
+                                                    "zero",
+                                                    "name"
+                                                ],
+                                                "description": "Mode",
+                                                "default": "blank"
+                                            },
+                                            "blank_char": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "braille",
+                                                    "hangul",
+                                                    "halfwidth",
+                                                    "zwsp"
+                                                ],
+                                                "description": "Blank character. Braille blank shows as a space-wide gap in most apps; zero width space takes no room at all.",
+                                                "default": "braille"
+                                            },
+                                            "blank_count": {
+                                                "type": "integer",
+                                                "minimum": 1,
+                                                "maximum": 1000,
+                                                "description": "How many",
+                                                "default": 10
+                                            },
+                                            "zw_text": {
+                                                "type": "string",
+                                                "description": "Text to check"
+                                            },
+                                            "zw_action": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "remove",
+                                                    "insert"
+                                                ],
+                                                "description": "Action",
+                                                "default": "remove"
+                                            },
+                                            "name_char": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "hangul",
+                                                    "braille",
+                                                    "halfwidth"
+                                                ],
+                                                "description": "Filler",
+                                                "default": "hangul"
+                                            },
+                                            "name_len": {
+                                                "type": "integer",
+                                                "minimum": 1,
+                                                "maximum": 16,
+                                                "description": "Name length",
+                                                "default": 3
+                                            }
+                                        },
+                                        "additionalProperties": false
+                                    }
+                                },
+                                "additionalProperties": false
+                            },
+                            "example": {
+                                "inputs": {
+                                    "mode": "blank",
+                                    "blank_char": "braille",
+                                    "blank_count": 10
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "The result",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RunResult"
+                                }
+                            }
+                        }
+                    },
+                    "400": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/v1/tools/kaomoji-and-text-face-collection": {
+            "post": {
+                "operationId": "kaomoji_and_text_face_collection",
+                "summary": "Kaomoji and Text Face Collection",
+                "description": "Browse 68 kaomoji, Lenny-style text faces and classic ASCII emoticons by mood, from (╯°□°)╯︵ ┻━┻ to ʕ•ᴥ•ʔ, and copy the whole list or one face. Web page: https://directory.milunir.com/text-tools/fancy-text/kaomoji-and-text-face-collection/",
+                "tags": [
+                    "tools"
+                ],
+                "requestBody": {
+                    "required": false,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "inputs": {
+                                        "type": "object",
+                                        "properties": {
+                                            "style": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "all",
+                                                    "k",
+                                                    "t",
+                                                    "e"
+                                                ],
+                                                "description": "Style",
+                                                "default": "all"
+                                            },
+                                            "mood": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "all",
+                                                    "happy",
+                                                    "love",
+                                                    "sad",
+                                                    "angry",
+                                                    "surprised",
+                                                    "shrug",
+                                                    "cute",
+                                                    "animal"
+                                                ],
+                                                "description": "Mood",
+                                                "default": "happy"
+                                            },
+                                            "search": {
+                                                "type": "string",
+                                                "description": "Search by name. Matches the short name of each face, such as bear or wink."
+                                            }
+                                        },
+                                        "additionalProperties": false
+                                    }
+                                },
+                                "additionalProperties": false
+                            },
+                            "example": {
+                                "inputs": {
+                                    "style": "k",
+                                    "mood": "happy"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "The result",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RunResult"
+                                }
+                            }
+                        }
+                    },
+                    "400": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/v1/tools/password-strength-checker": {
+            "post": {
+                "operationId": "password_strength_checker",
+                "summary": "Password Strength Checker",
+                "description": "Check a password's entropy in bits and how long a guesser needs to try every combination, or work out entropy from length and character set. Web page: https://directory.milunir.com/developer-tools/passwords-and-hashes/password-strength-checker/",
+                "tags": [
+                    "tools"
+                ],
+                "requestBody": {
+                    "required": false,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "inputs": {
+                                        "type": "object",
+                                        "properties": {
+                                            "mode": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "strength",
+                                                    "entropy"
+                                                ],
+                                                "description": "Mode",
+                                                "default": "strength"
+                                            },
+                                            "password": {
+                                                "type": "string",
+                                                "description": "Password. Checked in this browser only; nothing is sent or saved."
+                                            },
+                                            "length": {
+                                                "type": "integer",
+                                                "minimum": 1,
+                                                "maximum": 200,
+                                                "description": "Length. Characters, or words for a passphrase.",
+                                                "default": 12
+                                            },
+                                            "pool_size": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "10",
+                                                    "26",
+                                                    "36",
+                                                    "52",
+                                                    "62",
+                                                    "94",
+                                                    "2048",
+                                                    "7776"
+                                                ],
+                                                "description": "Chosen from",
+                                                "default": "94"
+                                            },
+                                            "speed": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "online",
+                                                    "slow",
+                                                    "fast"
+                                                ],
+                                                "description": "Attacker speed",
+                                                "default": "fast"
+                                            }
+                                        },
+                                        "additionalProperties": false
+                                    }
+                                },
+                                "additionalProperties": false
+                            },
+                            "example": {
+                                "inputs": {
+                                    "mode": "strength",
+                                    "password": "Tr0ub4dor&3",
+                                    "speed": "fast"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "The result",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RunResult"
+                                }
+                            }
+                        }
+                    },
+                    "400": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/v1/tools/random-emoji-generator": {
+            "post": {
+                "operationId": "random_emoji_generator",
+                "summary": "Random Emoji Generator",
+                "description": "Draw one to six random emoji from six themed sets, or typed emoticons and Japanese kaomoji by mood, with Unicode code points for every pick. Web page: https://directory.milunir.com/text-tools/fancy-text/random-emoji-generator/",
+                "tags": [
+                    "tools"
+                ],
+                "requestBody": {
+                    "required": false,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "inputs": {
+                                        "type": "object",
+                                        "properties": {
+                                            "mode": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "emoji",
+                                                    "emoticon",
+                                                    "kaomoji"
+                                                ],
+                                                "description": "Mode",
+                                                "default": "emoji"
+                                            },
+                                            "category": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "all",
+                                                    "food",
+                                                    "nature",
+                                                    "objects",
+                                                    "travel",
+                                                    "activities",
+                                                    "symbols"
+                                                ],
+                                                "description": "Emoji set",
+                                                "default": "all"
+                                            },
+                                            "mood": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "all",
+                                                    "happy",
+                                                    "sad",
+                                                    "love",
+                                                    "surprised"
+                                                ],
+                                                "description": "Mood",
+                                                "default": "all"
+                                            },
+                                            "mood_k": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "all",
+                                                    "happy",
+                                                    "sad",
+                                                    "love",
+                                                    "surprised"
+                                                ],
+                                                "description": "Mood",
+                                                "default": "all"
+                                            },
+                                            "count": {
+                                                "type": "integer",
+                                                "minimum": 1,
+                                                "maximum": 6,
+                                                "description": "How many",
+                                                "default": 3
+                                            }
+                                        },
+                                        "additionalProperties": false
+                                    }
+                                },
+                                "additionalProperties": false
+                            },
+                            "example": {
+                                "inputs": {
+                                    "mode": "emoji",
+                                    "category": "food",
+                                    "count": 3
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "The result",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RunResult"
+                                }
+                            }
+                        }
+                    },
+                    "400": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/v1/tools/random-string-generator": {
+            "post": {
+                "operationId": "random_string_generator",
+                "summary": "Random String Generator",
+                "description": "Make random strings in letters, digits, hex or with special characters, or blocked serial numbers like ABCDE-FGH23, with entropy in bits shown. Web page: https://directory.milunir.com/developer-tools/passwords-and-hashes/random-string-generator/",
+                "tags": [
+                    "tools"
+                ],
+                "requestBody": {
+                    "required": false,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "inputs": {
+                                        "type": "object",
+                                        "properties": {
+                                            "mode": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "random",
+                                                    "serial"
+                                                ],
+                                                "description": "Mode",
+                                                "default": "random"
+                                            },
+                                            "length": {
+                                                "type": "integer",
+                                                "minimum": 1,
+                                                "maximum": 256,
+                                                "description": "Length",
+                                                "default": 32
+                                            },
+                                            "count": {
+                                                "type": "integer",
+                                                "minimum": 1,
+                                                "maximum": 50,
+                                                "description": "How many",
+                                                "default": 5
+                                            },
+                                            "charset": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "alnum",
+                                                    "letters",
+                                                    "hex",
+                                                    "digits"
+                                                ],
+                                                "description": "Characters",
+                                                "default": "alnum"
+                                            },
+                                            "symbols": {
+                                                "type": "boolean",
+                                                "description": "Add special characters (!@#…)"
+                                            },
+                                            "prefix": {
+                                                "type": "string",
+                                                "description": "Prefix. Optional product or batch code put before the random part."
+                                            },
+                                            "groups": {
+                                                "type": "integer",
+                                                "minimum": 1,
+                                                "maximum": 8,
+                                                "description": "Blocks",
+                                                "default": 4
+                                            },
+                                            "group_size": {
+                                                "type": "integer",
+                                                "minimum": 2,
+                                                "maximum": 10,
+                                                "description": "Characters per block",
+                                                "default": 5
+                                            },
+                                            "serial_count": {
+                                                "type": "integer",
+                                                "minimum": 1,
+                                                "maximum": 50,
+                                                "description": "How many",
+                                                "default": 5
+                                            }
+                                        },
+                                        "additionalProperties": false
+                                    }
+                                },
+                                "additionalProperties": false
+                            },
+                            "example": {
+                                "inputs": {
+                                    "mode": "random",
+                                    "length": 32,
+                                    "count": 5,
+                                    "charset": "alnum",
+                                    "symbols": false
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "The result",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RunResult"
+                                }
+                            }
+                        }
+                    },
+                    "400": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/v1/tools/reverse-text": {
+            "post": {
+                "operationId": "reverse_text",
+                "summary": "Reverse Text",
+                "description": "Write text backwards, flip the order of words in a sentence, turn a list upside down, or reverse the letters inside each word. Emoji stay intact. Web page: https://directory.milunir.com/text-tools/text-formatting/reverse-text/",
+                "tags": [
+                    "tools"
+                ],
+                "requestBody": {
+                    "required": false,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "inputs": {
+                                        "type": "object",
+                                        "properties": {
+                                            "text": {
+                                                "type": "string",
+                                                "description": "Your text"
+                                            },
+                                            "reverse_by": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "characters",
+                                                    "words",
+                                                    "lines",
+                                                    "each_word"
+                                                ],
+                                                "description": "Reverse",
+                                                "default": "characters"
+                                            }
+                                        },
+                                        "additionalProperties": false,
+                                        "required": [
+                                            "text"
+                                        ]
+                                    }
+                                },
+                                "additionalProperties": false
+                            },
+                            "example": {
+                                "inputs": {
+                                    "text": "the sky is blue",
+                                    "reverse_by": "words"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "The result",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RunResult"
+                                }
+                            }
+                        }
+                    },
+                    "400": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/v1/tools/text-repeater": {
+            "post": {
+                "operationId": "text_repeater",
+                "summary": "Text Repeater",
+                "description": "Repeat a word, emoji or sentence up to 10,000 times with new lines, spaces, commas or your own separator between copies, then copy the block. Web page: https://directory.milunir.com/text-tools/text-formatting/text-repeater/",
+                "tags": [
+                    "tools"
+                ],
+                "requestBody": {
+                    "required": false,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "inputs": {
+                                        "type": "object",
+                                        "properties": {
+                                            "text": {
+                                                "type": "string",
+                                                "description": "Text to repeat"
+                                            },
+                                            "times": {
+                                                "type": "integer",
+                                                "minimum": 1,
+                                                "maximum": 10000,
+                                                "description": "Copies. Up to 10,000 copies, as long as the result stays under 500,000 characters.",
+                                                "default": 10
+                                            },
+                                            "separator": {
+                                                "type": "string",
+                                                "enum": [
+                                                    "newline",
+                                                    "space",
+                                                    "none",
+                                                    "comma",
+                                                    "custom"
+                                                ],
+                                                "description": "Between copies",
+                                                "default": "newline"
+                                            },
+                                            "custom_sep": {
+                                                "type": "string",
+                                                "description": "Custom separator",
+                                                "default": " | "
+                                            },
+                                            "number_lines": {
+                                                "type": "boolean",
+                                                "description": "Number each copy (1. 2. 3.)",
+                                                "default": false
+                                            }
+                                        },
+                                        "additionalProperties": false,
+                                        "required": [
+                                            "text"
+                                        ]
+                                    }
+                                },
+                                "additionalProperties": false
+                            },
+                            "example": {
+                                "inputs": {
+                                    "text": "hello",
+                                    "times": 5,
+                                    "separator": "space"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "The result",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/RunResult"
+                                }
+                            }
+                        }
+                    },
+                    "400": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    },
+                    "429": {
+                        "description": "Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Error"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "ToolSummary": {
+                "type": "object",
+                "properties": {
+                    "slug": {
+                        "type": "string"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "url": {
+                        "type": "string",
+                        "format": "uri"
+                    },
+                    "description": {
+                        "type": "string"
+                    }
+                }
+            },
+            "Stat": {
+                "type": "object",
+                "properties": {
+                    "value": {
+                        "description": "The raw value (number, string, or null)."
+                    },
+                    "display": {
+                        "type": "string",
+                        "description": "The value formatted as the page shows it."
+                    },
+                    "label": {
+                        "type": "string"
+                    }
+                }
+            },
+            "RunResult": {
+                "type": "object",
+                "required": [
+                    "ok",
+                    "tool",
+                    "result"
+                ],
+                "properties": {
+                    "ok": {
+                        "const": true
+                    },
+                    "tool": {
+                        "type": "string"
+                    },
+                    "result": {
+                        "type": "object",
+                        "properties": {
+                            "stats": {
+                                "type": "object",
+                                "description": "Keyed by output key; the main result is \"primary\".",
+                                "additionalProperties": {
+                                    "$ref": "#/components/schemas/Stat"
+                                }
+                            },
+                            "table": {
+                                "type": [
+                                    "object",
+                                    "null"
+                                ],
+                                "description": "The table the page shows, when the tool has one (up to 500 rows). Each row is keyed by column key.",
+                                "properties": {
+                                    "columns": {
+                                        "type": "array",
+                                        "items": {
+                                            "type": "object",
+                                            "properties": {
+                                                "key": {
+                                                    "type": "string"
+                                                },
+                                                "label": {
+                                                    "type": "string"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "rows": {
+                                        "type": "array",
+                                        "items": {
+                                            "type": "object"
+                                        }
+                                    }
+                                }
+                            },
+                            "text": {
+                                "type": [
+                                    "string",
+                                    "null"
+                                ]
+                            },
+                            "steps": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            },
+                            "warnings": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    },
+                    "data": {
+                        "type": [
+                            "object",
+                            "null"
+                        ],
+                        "description": "Set when the tool used a data feed: its id, date and the attribution you must show.",
+                        "properties": {
+                            "feed": {
+                                "type": "string"
+                            },
+                            "date": {
+                                "type": [
+                                    "string",
+                                    "null"
+                                ]
+                            },
+                            "attribution": {
+                                "type": "object",
+                                "properties": {
+                                    "text": {
+                                        "type": "string"
+                                    },
+                                    "url": {
+                                        "type": "string"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "Error": {
+                "type": "object",
+                "required": [
+                    "ok",
+                    "error"
+                ],
+                "properties": {
+                    "ok": {
+                        "const": false
+                    },
+                    "error": {
+                        "type": "object",
+                        "required": [
+                            "code",
+                            "message"
+                        ],
+                        "properties": {
+                            "code": {
+                                "enum": [
+                                    "invalid_input",
+                                    "unknown_tool",
+                                    "rate_limited",
+                                    "internal"
+                                ]
+                            },
+                            "message": {
+                                "type": "string"
+                            },
+                            "field": {
+                                "type": [
+                                    "string",
+                                    "null"
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

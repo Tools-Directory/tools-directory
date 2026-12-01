@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Tools-Directory/tools-directory",
+  "title": "Tools Directory",
+  "description": "Free everyday text, developer, math and conversion tools as MCP tools. Same answers as the web pages. No key.",
+  "version": "1.0.0",
+  "websiteUrl": "https://directory.milunir.com/docs/mcp-setup/",
+  "repository": {
+    "url": "https://github.com/Tools-Directory/tools-directory",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.tools-directory.workers.dev/mcp"
+    }
+  ]
+}

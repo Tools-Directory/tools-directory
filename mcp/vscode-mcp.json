@@ -1,0 +1,5 @@
+{
+  "servers": {
+    "tools-directory": { "type": "http", "url": "https://api.tools-directory.workers.dev/mcp" }
+  }
+}
