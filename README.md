@@ -15,7 +15,7 @@ Same code as the web pages, so the API and the page always agree. <b>No key. No 
 [![MCP server](https://img.shields.io/badge/MCP-remote%20server-6E56CF?style=flat-square)](#connect-an-ai-agent-mcp)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)](openapi.json)
 [![No API key](https://img.shields.io/badge/API%20key-not%20needed-2EA44F?style=flat-square)](#quick-start)
-[![Tools](https://img.shields.io/badge/tools-28%20live-0A7CFF?style=flat-square)](#tools)
+[![Tools](https://img.shields.io/badge/tools-39%20live-0A7CFF?style=flat-square)](#tools)
 [![CORS](https://img.shields.io/badge/CORS-open-555?style=flat-square)](#endpoints)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
@@ -201,7 +201,7 @@ Where your plan allows custom connectors (developer mode), add a connector with 
 ## Tools
 
 <!-- tool-count:start -->
-**28 tools** are live today, in 4 categories, with new ones added every day.
+**39 tools** are live today, in 4 categories, with new ones added every day.
 <!-- tool-count:end -->
 
 The table below lists each category. The full list, with every tool and its slug, is in **[TOOLS.md](TOOLS.md)**. Both refresh every day. The newest list is always [`GET /v1/tools`](https://api.tools-directory.workers.dev/v1/tools).
@@ -210,9 +210,9 @@ The table below lists each category. The full list, with every tool and its slug
 | Category | Tools | A few to try |
 | --- | ---: | --- |
 | [Text Tools](https://directory.milunir.com/text-tools/) | 17 | [ASCII Art Generator](https://directory.milunir.com/text-tools/fancy-text/ascii-art-generator/), [Case Converter](https://directory.milunir.com/text-tools/text-formatting/case-converter/), [Duplicate Remover](https://directory.milunir.com/text-tools/text-formatting/duplicate-remover/) |
-| [Math Calculators](https://directory.milunir.com/math-calculators/) | 5 | [Fraction Calculator](https://directory.milunir.com/math-calculators/basic-math/fraction-calculator/), [Long Division and Long Arithmetic Calculator](https://directory.milunir.com/math-calculators/basic-math/long-division-and-long-arithmetic-calculator/), [Percentage Calculator](https://directory.milunir.com/math-calculators/basic-math/percentage-calculator/) |
+| [Math Calculators](https://directory.milunir.com/math-calculators/) | 10 | [Binomial Theorem and Pascal Triangle](https://directory.milunir.com/math-calculators/number-tools/binomial-theorem-and-pascal-triangle/), [Factors, Prime Factorization and Prime Checker](https://directory.milunir.com/math-calculators/number-tools/factors-prime-factorization-and-prime-checker/), [Fraction Calculator](https://directory.milunir.com/math-calculators/basic-math/fraction-calculator/) |
+| [Developer Tools](https://directory.milunir.com/developer-tools/) | 9 | [Base64 and Base-N Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/base64-and-base-n-encoder-and-decoder/), [HTML and XML Entity Encoder Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/html-and-xml-entity-encoder-decoder/), [JWT Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/jwt-encoder-and-decoder/) |
 | [Color Tools](https://directory.milunir.com/color-tools/) | 3 | [Color Mixer](https://directory.milunir.com/color-tools/color-pickers/color-mixer/), [Color Name Finder](https://directory.milunir.com/color-tools/color-pickers/color-name-finder/), [Invert Color](https://directory.milunir.com/color-tools/color-pickers/invert-color/) |
-| [Developer Tools](https://directory.milunir.com/developer-tools/) | 3 | [Password Strength Checker](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-strength-checker/), [Password, Passphrase and PIN Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-passphrase-and-pin-generator/), [Random String Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/random-string-generator/) |
 <!-- tool-table:end -->
 
 Browse every tool on the site: **[All tools →](https://directory.milunir.com/tools/)**

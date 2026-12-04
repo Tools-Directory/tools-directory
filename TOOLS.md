@@ -1,15 +1,15 @@
 # All tools
 
-28 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+39 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
 ## Categories
 
 - [Text Tools](#text-tools) (17)
-- [Math Calculators](#math-calculators) (5)
+- [Math Calculators](#math-calculators) (10)
+- [Developer Tools](#developer-tools) (9)
 - [Color Tools](#color-tools) (3)
-- [Developer Tools](#developer-tools) (3)
 
 ## Text Tools
 
@@ -56,6 +56,16 @@ This file is refreshed every day from the live tool list. The newest list is alw
 
 [Open the Math Calculators page](https://directory.milunir.com/math-calculators/)
 
+### Number Tools
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Binomial Theorem and Pascal Triangle](https://directory.milunir.com/math-calculators/number-tools/binomial-theorem-and-pascal-triangle/) | `binomial-theorem-and-pascal-triangle` | Expand (ax + b)^n term by term, find any single term, list Pascal's triangle up to row 30, or get a multinomial coefficient such as 4!/(2!1!1!) = 12. |
+| [Factors, Prime Factorization and Prime Checker](https://directory.milunir.com/math-calculators/number-tools/factors-prime-factorization-and-prime-checker/) | `factors-prime-factorization-and-prime-checker` | Find every factor pair of a whole number, its prime factorization with exponents, and whether it is prime, perfect, even or odd. |
+| [GCF and LCM Calculator](https://directory.milunir.com/math-calculators/number-tools/gcf-and-lcm-calculator/) | `gcf-and-lcm-calculator` | Find the greatest common factor and least common multiple of 2 to 20 whole numbers, with Euclid's division steps and each number's prime factorization. |
+| [Number to Words Converter](https://directory.milunir.com/math-calculators/number-tools/number-to-words-converter/) | `number-to-words-converter` | Write any number up to 15 digits in English words using million or lakh and crore grouping, read words back as digits, or list each digit's place value. |
+| [Roman Numeral Converter](https://directory.milunir.com/math-calculators/number-tools/roman-numeral-converter/) | `roman-numeral-converter` | Turn any whole number from 1 to 3999 into Roman numerals, or read a numeral like MCMXCIV back as 1994, with each subtractive pair shown. |
+
 ### Basic Math
 
 | Tool | Slug | What it does |
@@ -65,6 +75,34 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Percentage Calculator](https://directory.milunir.com/math-calculators/basic-math/percentage-calculator/) | `percentage-calculator` | Find X% of Y, what percent one number is of another, percent change, percent difference, percent error, or the value before a markup. |
 | [Ratio and Proportion Calculator](https://directory.milunir.com/math-calculators/basic-math/ratio-and-proportion-calculator/) | `ratio-and-proportion-calculator` | Solve A : B = C : x by cross multiplication, reduce ratios like 12 : 16 to 3 : 4, and find unit rates, scale factors and golden ratio lengths. |
 | [Scientific Calculator](https://directory.milunir.com/math-calculators/basic-math/scientific-calculator/) | `scientific-calculator` | Type a full expression with sin, cos, log, ln, roots, powers and factorials. |
+
+## Developer Tools
+
+[Open the Developer Tools page](https://directory.milunir.com/developer-tools/)
+
+### Encoders Decoders
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Base64 and Base-N Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/base64-and-base-n-encoder-and-decoder/) | `base64-and-base-n-encoder-and-decoder` | Encode or decode Base64, URL-safe Base64, Base32, Base58, Ascii85 and hex from UTF-8 text. |
+| [HTML and XML Entity Encoder Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/html-and-xml-entity-encoder-decoder/) | `html-and-xml-entity-encoder-decoder` | Escape markup into character references such as &lt; and &amp;, or decode &copy;, &#169; and &#x20AC; back to symbols, with HTML or strict XML rules. |
+| [JWT Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/jwt-encoder-and-decoder/) | `jwt-encoder-and-decoder` | Decode a JSON Web Token into its header and claims, check an HS256 signature against a secret, or sign a JSON payload. |
+| [Morse Code Translator](https://directory.milunir.com/developer-tools/encoders-decoders/morse-code-translator/) | `morse-code-translator` | Turn English text into International Morse code or decode dots and dashes back to letters, with a per-letter table and the sending time at your WPM. |
+| [URL Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/url-encoder-and-decoder/) | `url-encoder-and-decoder` | Encode text for a URL or decode %XX codes back to text. |
+
+### Passwords and Hashes
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Password Strength Checker](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-strength-checker/) | `password-strength-checker` | Check a password's entropy in bits and how long a guesser needs to try every combination, or work out entropy from length and character set. |
+| [Password, Passphrase and PIN Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-passphrase-and-pin-generator/) | `password-passphrase-and-pin-generator` | Make random passwords, word passphrases, pronounceable strings or numeric PINs, in batches of up to 50, each with its entropy in bits. |
+| [Random String Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/random-string-generator/) | `random-string-generator` | Make random strings in letters, digits, hex or with special characters, or blocked serial numbers like ABCDE-FGH23, with entropy in bits shown. |
+
+### Generators Validators
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [UUID Generator](https://directory.milunir.com/developer-tools/generators-validators/uuid-generator/) | `uuid-generator` | Make random v4, time-ordered v7, v1 and name-based v5 UUIDs, ULIDs or NanoIDs, up to 100 at a time, and decode any UUID to read its version and timestamp. |
 
 ## Color Tools
 
@@ -77,15 +115,3 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Color Mixer](https://directory.milunir.com/color-tools/color-pickers/color-mixer/) | `color-mixer` | Mix two hex colors at any ratio, build a color from RGB values, preview a paint-style mix, or split a gradient into 3 to 20 hex steps. |
 | [Color Name Finder](https://directory.milunir.com/color-tools/color-pickers/color-name-finder/) | `color-name-finder` | Turn a hex or RGB value into the nearest of the 148 CSS color names, look up a name's hex code, or browse the full web color names list. |
 | [Invert Color](https://directory.milunir.com/color-tools/color-pickers/invert-color/) | `invert-color` | Invert a hex code or RGB value: each channel becomes 255 minus its value, so #1E90FF turns into #E16F00 and pure red becomes cyan #00FFFF. |
-
-## Developer Tools
-
-[Open the Developer Tools page](https://directory.milunir.com/developer-tools/)
-
-### Passwords and Hashes
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [Password Strength Checker](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-strength-checker/) | `password-strength-checker` | Check a password's entropy in bits and how long a guesser needs to try every combination, or work out entropy from length and character set. |
-| [Password, Passphrase and PIN Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-passphrase-and-pin-generator/) | `password-passphrase-and-pin-generator` | Make random passwords, word passphrases, pronounceable strings or numeric PINs, in batches of up to 50, each with its entropy in bits. |
-| [Random String Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/random-string-generator/) | `random-string-generator` | Make random strings in letters, digits, hex or with special characters, or blocked serial numbers like ABCDE-FGH23, with entropy in bits shown. |
