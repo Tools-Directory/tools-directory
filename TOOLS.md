@@ -1,6 +1,6 @@
 # All tools
 
-39 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+46 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
@@ -9,7 +9,8 @@ This file is refreshed every day from the live tool list. The newest list is alw
 - [Text Tools](#text-tools) (17)
 - [Math Calculators](#math-calculators) (10)
 - [Developer Tools](#developer-tools) (9)
-- [Color Tools](#color-tools) (3)
+- [Color Tools](#color-tools) (7)
+- [Unit Converters](#unit-converters) (3)
 
 ## Text Tools
 
@@ -108,6 +109,12 @@ This file is refreshed every day from the live tool list. The newest list is alw
 
 [Open the Color Tools page](https://directory.milunir.com/color-tools/)
 
+### Color Converters
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Color Converter](https://directory.milunir.com/color-tools/color-converters/color-converter/) | `color-converter` | Paste one color code and read it in HEX, RGB, HSL, HSV and CMYK at once, with the working shown, e.g. |
+
 ### Color Pickers
 
 | Tool | Slug | What it does |
@@ -115,3 +122,23 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Color Mixer](https://directory.milunir.com/color-tools/color-pickers/color-mixer/) | `color-mixer` | Mix two hex colors at any ratio, build a color from RGB values, preview a paint-style mix, or split a gradient into 3 to 20 hex steps. |
 | [Color Name Finder](https://directory.milunir.com/color-tools/color-pickers/color-name-finder/) | `color-name-finder` | Turn a hex or RGB value into the nearest of the 148 CSS color names, look up a name's hex code, or browse the full web color names list. |
 | [Invert Color](https://directory.milunir.com/color-tools/color-pickers/invert-color/) | `invert-color` | Invert a hex code or RGB value: each channel becomes 255 minus its value, so #1E90FF turns into #E16F00 and pure red becomes cyan #00FFFF. |
+
+### Color Palettes
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Color Palette and Scheme Generator](https://directory.milunir.com/color-tools/color-palettes/color-palette-and-scheme-generator/) | `color-palette-and-scheme-generator` | Build complementary, analogous, triadic, tetradic, square or monochromatic palettes from one hex code and export them as CSS variables, SCSS or JSON. |
+| [Color Shades, Tints and Tones Generator](https://directory.milunir.com/color-tools/color-palettes/color-shades-tints-and-tones-generator/) | `color-shades-tints-and-tones-generator` | Mix any hex color toward black, white or gray in 2 to 20 steps, shift hue, saturation and lightness, or build a Tailwind 50–950 scale. |
+| [Skin, Hair and Eye Color Palettes](https://directory.milunir.com/color-tools/color-palettes/skin-hair-and-eye-color-palettes/) | `skin-hair-and-eye-color-palettes` | Match a skin, hair or eye hex code to the nearest of 35 reference swatches by CIE Lab ΔE, and copy each swatch code for paint or digital art. |
+
+## Unit Converters
+
+[Open the Unit Converters page](https://directory.milunir.com/unit-converters/)
+
+### Common Converters
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Currency Converter](https://directory.milunir.com/unit-converters/common-converters/currency-converter/) | `currency-converter` | Convert between 30 world currencies at the latest daily reference rates, with the cross rate, the reverse rate and the rate date shown. |
+| [Length Converter](https://directory.milunir.com/unit-converters/common-converters/length-converter/) | `length-converter` | Convert lengths between 12 metric, imperial and astronomical units, or turn a height in feet and inches into centimeters, with exact factors. |
+| [Temperature Converter (with Oven Gas Mark)](https://directory.milunir.com/unit-converters/common-converters/temperature-converter-with-oven-gas-mark/) | `temperature-converter-with-oven-gas-mark` | Convert between Celsius, Fahrenheit, kelvin, Rankine and Réaumur, read a gas mark as °F and °C, and adjust fan oven settings by 20 °C. |
