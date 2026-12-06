@@ -1,14 +1,14 @@
 # All tools
 
-46 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+50 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
 ## Categories
 
 - [Text Tools](#text-tools) (17)
-- [Math Calculators](#math-calculators) (10)
-- [Developer Tools](#developer-tools) (9)
+- [Math Calculators](#math-calculators) (12)
+- [Developer Tools](#developer-tools) (11)
 - [Color Tools](#color-tools) (7)
 - [Unit Converters](#unit-converters) (3)
 
@@ -57,6 +57,13 @@ This file is refreshed every day from the live tool list. The newest list is alw
 
 [Open the Math Calculators page](https://directory.milunir.com/math-calculators/)
 
+### Geometry
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Area and Perimeter Calculator](https://directory.milunir.com/math-calculators/geometry/area-and-perimeter-calculator/) | `area-and-perimeter-calculator` | Area, perimeter and diagonals of a square, rectangle, parallelogram, rhombus or trapezoid, with each formula worked through using your own lengths. |
+| [Distance and Midpoint Calculator](https://directory.milunir.com/math-calculators/geometry/distance-and-midpoint-calculator/) | `distance-and-midpoint-calculator` | Find the straight-line distance and midpoint between two points in 2D or 3D, with the exact radical form, plus the section point for any m:n ratio. |
+
 ### Number Tools
 
 | Tool | Slug | What it does |
@@ -90,6 +97,13 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [JWT Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/jwt-encoder-and-decoder/) | `jwt-encoder-and-decoder` | Decode a JSON Web Token into its header and claims, check an HS256 signature against a secret, or sign a JSON payload. |
 | [Morse Code Translator](https://directory.milunir.com/developer-tools/encoders-decoders/morse-code-translator/) | `morse-code-translator` | Turn English text into International Morse code or decode dots and dashes back to letters, with a per-letter table and the sending time at your WPM. |
 | [URL Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/url-encoder-and-decoder/) | `url-encoder-and-decoder` | Encode text for a URL or decode %XX codes back to text. |
+
+### Code Formatters
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [HTML Validator](https://directory.milunir.com/developer-tools/code-formatters/html-validator/) | `html-validator` | Check HTML for unclosed or stray tags, end tags on void elements, duplicate ids, missing alt text and obsolete tags, with the line number of each problem. |
+| [SQL Formatter](https://directory.milunir.com/developer-tools/code-formatters/sql-formatter/) | `sql-formatter` | Lay out a SQL query with one clause per line and 2-space, 4-space or tab indents, or minify it to one line with comments removed and string literals kept. |
 
 ### Passwords and Hashes
 
