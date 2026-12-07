@@ -1,16 +1,16 @@
 # All tools
 
-50 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+56 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
 ## Categories
 
-- [Text Tools](#text-tools) (17)
+- [Text Tools](#text-tools) (18)
+- [Developer Tools](#developer-tools) (12)
 - [Math Calculators](#math-calculators) (12)
-- [Developer Tools](#developer-tools) (11)
-- [Color Tools](#color-tools) (7)
-- [Unit Converters](#unit-converters) (3)
+- [Color Tools](#color-tools) (9)
+- [Unit Converters](#unit-converters) (5)
 
 ## Text Tools
 
@@ -43,6 +43,7 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [HTML and Text Converter](https://directory.milunir.com/text-tools/text-editors/html-and-text-converter/) | `html-and-text-converter` | Turn plain text into safe HTML paragraphs with &amp; and &lt; escaped, or strip tags from HTML and decode entities back to readable text. |
 | [Lorem Ipsum Generator](https://directory.milunir.com/text-tools/text-editors/lorem-ipsum-generator/) | `lorem-ipsum-generator` | Make placeholder text by paragraphs, sentences or words: classic Lorem ipsum, meaty bacon ipsum, or readable English cut to an exact character count. |
 | [Online Notepad](https://directory.milunir.com/text-tools/text-editors/online-notepad/) | `online-notepad` | A plain-text notepad that keeps your note in this browser between visits, with live word, character and line counts. |
+| [Text Diff Checker](https://directory.milunir.com/text-tools/text-editors/text-diff-checker/) | `text-diff-checker` | Paste two versions of a text and see every added, removed and changed line, or narrow it down to the exact words. |
 
 ### Word Counters
 
@@ -52,6 +53,42 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Syllable Counter](https://directory.milunir.com/text-tools/word-counters/syllable-counter/) | `syllable-counter` | Count syllables in a word, in each line of a poem, or check a haiku against 5-7-5. |
 | [Word Frequency and Keyword Density Checker](https://directory.milunir.com/text-tools/word-counters/word-frequency-and-keyword-density-checker/) | `word-frequency-and-keyword-density-checker` | Count how often each word or 2–5 word phrase appears, and get the density of one keyword as matches ÷ total words × 100, with a table of the top 20. |
 | [Words to Pages and Book Length Calculator](https://directory.milunir.com/text-tools/word-counters/words-to-pages-and-book-length-calculator/) | `words-to-pages-and-book-length-calculator` | Turn a word count into typed or handwritten pages, or pages into words, and see if the draft is flash fiction, a novella or a novel by SFWA bands. |
+
+## Developer Tools
+
+[Open the Developer Tools page](https://directory.milunir.com/developer-tools/)
+
+### Encoders Decoders
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Base64 and Base-N Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/base64-and-base-n-encoder-and-decoder/) | `base64-and-base-n-encoder-and-decoder` | Encode or decode Base64, URL-safe Base64, Base32, Base58, Ascii85 and hex from UTF-8 text. |
+| [HTML and XML Entity Encoder Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/html-and-xml-entity-encoder-decoder/) | `html-and-xml-entity-encoder-decoder` | Escape markup into character references such as &lt; and &amp;, or decode &copy;, &#169; and &#x20AC; back to symbols, with HTML or strict XML rules. |
+| [JWT Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/jwt-encoder-and-decoder/) | `jwt-encoder-and-decoder` | Decode a JSON Web Token into its header and claims, check an HS256 signature against a secret, or sign a JSON payload. |
+| [Morse Code Translator](https://directory.milunir.com/developer-tools/encoders-decoders/morse-code-translator/) | `morse-code-translator` | Turn English text into International Morse code or decode dots and dashes back to letters, with a per-letter table and the sending time at your WPM. |
+| [URL Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/url-encoder-and-decoder/) | `url-encoder-and-decoder` | Encode text for a URL or decode %XX codes back to text. |
+
+### Generators Validators
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Credit Card Validator](https://directory.milunir.com/developer-tools/generators-validators/credit-card-validator/) | `credit-card-validator` | Check a card number with the Luhn mod 10 rule, see the network from its first digits, and get the correct last digit. |
+| [UUID Generator](https://directory.milunir.com/developer-tools/generators-validators/uuid-generator/) | `uuid-generator` | Make random v4, time-ordered v7, v1 and name-based v5 UUIDs, ULIDs or NanoIDs, up to 100 at a time, and decode any UUID to read its version and timestamp. |
+
+### Code Formatters
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [HTML Validator](https://directory.milunir.com/developer-tools/code-formatters/html-validator/) | `html-validator` | Check HTML for unclosed or stray tags, end tags on void elements, duplicate ids, missing alt text and obsolete tags, with the line number of each problem. |
+| [SQL Formatter](https://directory.milunir.com/developer-tools/code-formatters/sql-formatter/) | `sql-formatter` | Lay out a SQL query with one clause per line and 2-space, 4-space or tab indents, or minify it to one line with comments removed and string literals kept. |
+
+### Passwords and Hashes
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Password Strength Checker](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-strength-checker/) | `password-strength-checker` | Check a password's entropy in bits and how long a guesser needs to try every combination, or work out entropy from length and character set. |
+| [Password, Passphrase and PIN Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-passphrase-and-pin-generator/) | `password-passphrase-and-pin-generator` | Make random passwords, word passphrases, pronounceable strings or numeric PINs, in batches of up to 50, each with its entropy in bits. |
+| [Random String Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/random-string-generator/) | `random-string-generator` | Make random strings in letters, digits, hex or with special characters, or blocked serial numbers like ABCDE-FGH23, with entropy in bits shown. |
 
 ## Math Calculators
 
@@ -84,41 +121,6 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Ratio and Proportion Calculator](https://directory.milunir.com/math-calculators/basic-math/ratio-and-proportion-calculator/) | `ratio-and-proportion-calculator` | Solve A : B = C : x by cross multiplication, reduce ratios like 12 : 16 to 3 : 4, and find unit rates, scale factors and golden ratio lengths. |
 | [Scientific Calculator](https://directory.milunir.com/math-calculators/basic-math/scientific-calculator/) | `scientific-calculator` | Type a full expression with sin, cos, log, ln, roots, powers and factorials. |
 
-## Developer Tools
-
-[Open the Developer Tools page](https://directory.milunir.com/developer-tools/)
-
-### Encoders Decoders
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [Base64 and Base-N Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/base64-and-base-n-encoder-and-decoder/) | `base64-and-base-n-encoder-and-decoder` | Encode or decode Base64, URL-safe Base64, Base32, Base58, Ascii85 and hex from UTF-8 text. |
-| [HTML and XML Entity Encoder Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/html-and-xml-entity-encoder-decoder/) | `html-and-xml-entity-encoder-decoder` | Escape markup into character references such as &lt; and &amp;, or decode &copy;, &#169; and &#x20AC; back to symbols, with HTML or strict XML rules. |
-| [JWT Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/jwt-encoder-and-decoder/) | `jwt-encoder-and-decoder` | Decode a JSON Web Token into its header and claims, check an HS256 signature against a secret, or sign a JSON payload. |
-| [Morse Code Translator](https://directory.milunir.com/developer-tools/encoders-decoders/morse-code-translator/) | `morse-code-translator` | Turn English text into International Morse code or decode dots and dashes back to letters, with a per-letter table and the sending time at your WPM. |
-| [URL Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/url-encoder-and-decoder/) | `url-encoder-and-decoder` | Encode text for a URL or decode %XX codes back to text. |
-
-### Code Formatters
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [HTML Validator](https://directory.milunir.com/developer-tools/code-formatters/html-validator/) | `html-validator` | Check HTML for unclosed or stray tags, end tags on void elements, duplicate ids, missing alt text and obsolete tags, with the line number of each problem. |
-| [SQL Formatter](https://directory.milunir.com/developer-tools/code-formatters/sql-formatter/) | `sql-formatter` | Lay out a SQL query with one clause per line and 2-space, 4-space or tab indents, or minify it to one line with comments removed and string literals kept. |
-
-### Passwords and Hashes
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [Password Strength Checker](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-strength-checker/) | `password-strength-checker` | Check a password's entropy in bits and how long a guesser needs to try every combination, or work out entropy from length and character set. |
-| [Password, Passphrase and PIN Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-passphrase-and-pin-generator/) | `password-passphrase-and-pin-generator` | Make random passwords, word passphrases, pronounceable strings or numeric PINs, in batches of up to 50, each with its entropy in bits. |
-| [Random String Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/random-string-generator/) | `random-string-generator` | Make random strings in letters, digits, hex or with special characters, or blocked serial numbers like ABCDE-FGH23, with entropy in bits shown. |
-
-### Generators Validators
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [UUID Generator](https://directory.milunir.com/developer-tools/generators-validators/uuid-generator/) | `uuid-generator` | Make random v4, time-ordered v7, v1 and name-based v5 UUIDs, ULIDs or NanoIDs, up to 100 at a time, and decode any UUID to read its version and timestamp. |
-
 ## Color Tools
 
 [Open the Color Tools page](https://directory.milunir.com/color-tools/)
@@ -127,7 +129,9 @@ This file is refreshed every day from the live tool list. The newest list is alw
 
 | Tool | Slug | What it does |
 | --- | --- | --- |
+| [Color Blindness Simulator](https://directory.milunir.com/color-tools/color-converters/color-blindness-simulator/) | `color-blindness-simulator` | See how hex colors look with protanopia, deuteranopia, tritanopia or achromatopsia, using the Machado 2009 matrices, and spot palette pairs that merge. |
 | [Color Converter](https://directory.milunir.com/color-tools/color-converters/color-converter/) | `color-converter` | Paste one color code and read it in HEX, RGB, HSL, HSV and CMYK at once, with the working shown, e.g. |
+| [Color Distance Calculator](https://directory.milunir.com/color-tools/color-converters/color-distance-calculator/) | `color-distance-calculator` | Measure how far apart two colors are with CIEDE2000, CIE76 or plain RGB distance. |
 
 ### Color Pickers
 
@@ -153,6 +157,8 @@ This file is refreshed every day from the live tool list. The newest list is alw
 
 | Tool | Slug | What it does |
 | --- | --- | --- |
+| [Area Converter](https://directory.milunir.com/unit-converters/common-converters/area-converter/) | `area-converter` | Convert area between 10 units, from square inches and square meters to acres, hectares and square miles, with NIST exact factors such as 43,560 sq ft per acre. |
 | [Currency Converter](https://directory.milunir.com/unit-converters/common-converters/currency-converter/) | `currency-converter` | Convert between 30 world currencies at the latest daily reference rates, with the cross rate, the reverse rate and the rate date shown. |
 | [Length Converter](https://directory.milunir.com/unit-converters/common-converters/length-converter/) | `length-converter` | Convert lengths between 12 metric, imperial and astronomical units, or turn a height in feet and inches into centimeters, with exact factors. |
 | [Temperature Converter (with Oven Gas Mark)](https://directory.milunir.com/unit-converters/common-converters/temperature-converter-with-oven-gas-mark/) | `temperature-converter-with-oven-gas-mark` | Convert between Celsius, Fahrenheit, kelvin, Rankine and Réaumur, read a gas mark as °F and °C, and adjust fan oven settings by 20 °C. |
+| [Weight and Mass Converter](https://directory.milunir.com/unit-converters/common-converters/weight-and-mass-converter/) | `weight-and-mass-converter` | Convert weight and mass between 17 units, from micrograms and carats to stone, tons and troy ounces, or turn stone and pounds into kilograms. |
