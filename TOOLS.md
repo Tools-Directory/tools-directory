@@ -1,15 +1,15 @@
 # All tools
 
-56 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+59 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
 ## Categories
 
 - [Text Tools](#text-tools) (18)
+- [Math Calculators](#math-calculators) (14)
 - [Developer Tools](#developer-tools) (12)
-- [Math Calculators](#math-calculators) (12)
-- [Color Tools](#color-tools) (9)
+- [Color Tools](#color-tools) (10)
 - [Unit Converters](#unit-converters) (5)
 
 ## Text Tools
@@ -54,6 +54,39 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Word Frequency and Keyword Density Checker](https://directory.milunir.com/text-tools/word-counters/word-frequency-and-keyword-density-checker/) | `word-frequency-and-keyword-density-checker` | Count how often each word or 2–5 word phrase appears, and get the density of one keyword as matches ÷ total words × 100, with a table of the top 20. |
 | [Words to Pages and Book Length Calculator](https://directory.milunir.com/text-tools/word-counters/words-to-pages-and-book-length-calculator/) | `words-to-pages-and-book-length-calculator` | Turn a word count into typed or handwritten pages, or pages into words, and see if the draft is flash fiction, a novella or a novel by SFWA bands. |
 
+## Math Calculators
+
+[Open the Math Calculators page](https://directory.milunir.com/math-calculators/)
+
+### Geometry
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Area and Perimeter Calculator](https://directory.milunir.com/math-calculators/geometry/area-and-perimeter-calculator/) | `area-and-perimeter-calculator` | Area, perimeter and diagonals of a square, rectangle, parallelogram, rhombus or trapezoid, with each formula worked through using your own lengths. |
+| [Distance and Midpoint Calculator](https://directory.milunir.com/math-calculators/geometry/distance-and-midpoint-calculator/) | `distance-and-midpoint-calculator` | Find the straight-line distance and midpoint between two points in 2D or 3D, with the exact radical form, plus the section point for any m:n ratio. |
+| [Slope and Line Equation Calculator](https://directory.milunir.com/math-calculators/geometry/slope-and-line-equation-calculator/) | `slope-and-line-equation-calculator` | Find the slope, y = mx + b, and both intercepts from two points, a point and slope, standard form Ax + By = C, or a parallel or perpendicular line. |
+| [Triangle Calculator (with Right Triangle)](https://directory.milunir.com/math-calculators/geometry/triangle-calculator-with-right-triangle/) | `triangle-calculator-with-right-triangle` | Solve any triangle from three sides, two sides and an angle, or two angles and a side. |
+
+### Number Tools
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Binomial Theorem and Pascal Triangle](https://directory.milunir.com/math-calculators/number-tools/binomial-theorem-and-pascal-triangle/) | `binomial-theorem-and-pascal-triangle` | Expand (ax + b)^n term by term, find any single term, list Pascal's triangle up to row 30, or get a multinomial coefficient such as 4!/(2!1!1!) = 12. |
+| [Factors, Prime Factorization and Prime Checker](https://directory.milunir.com/math-calculators/number-tools/factors-prime-factorization-and-prime-checker/) | `factors-prime-factorization-and-prime-checker` | Find every factor pair of a whole number, its prime factorization with exponents, and whether it is prime, perfect, even or odd. |
+| [GCF and LCM Calculator](https://directory.milunir.com/math-calculators/number-tools/gcf-and-lcm-calculator/) | `gcf-and-lcm-calculator` | Find the greatest common factor and least common multiple of 2 to 20 whole numbers, with Euclid's division steps and each number's prime factorization. |
+| [Number to Words Converter](https://directory.milunir.com/math-calculators/number-tools/number-to-words-converter/) | `number-to-words-converter` | Write any number up to 15 digits in English words using million or lakh and crore grouping, read words back as digits, or list each digit's place value. |
+| [Roman Numeral Converter](https://directory.milunir.com/math-calculators/number-tools/roman-numeral-converter/) | `roman-numeral-converter` | Turn any whole number from 1 to 3999 into Roman numerals, or read a numeral like MCMXCIV back as 1994, with each subtractive pair shown. |
+
+### Basic Math
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Fraction Calculator](https://directory.milunir.com/math-calculators/basic-math/fraction-calculator/) | `fraction-calculator` | Add, subtract, multiply, divide or compare fractions and mixed numbers like 1 1/2, then see each step, the lowest-terms answer and its decimal. |
+| [Long Division and Long Arithmetic Calculator](https://directory.milunir.com/math-calculators/basic-math/long-division-and-long-arithmetic-calculator/) | `long-division-and-long-arithmetic-calculator` | Long division with the remainder, modulo and every bring-down step, plus long multiplication, addition and subtraction worked column by column. |
+| [Percentage Calculator](https://directory.milunir.com/math-calculators/basic-math/percentage-calculator/) | `percentage-calculator` | Find X% of Y, what percent one number is of another, percent change, percent difference, percent error, or the value before a markup. |
+| [Ratio and Proportion Calculator](https://directory.milunir.com/math-calculators/basic-math/ratio-and-proportion-calculator/) | `ratio-and-proportion-calculator` | Solve A : B = C : x by cross multiplication, reduce ratios like 12 : 16 to 3 : 4, and find unit rates, scale factors and golden ratio lengths. |
+| [Scientific Calculator](https://directory.milunir.com/math-calculators/basic-math/scientific-calculator/) | `scientific-calculator` | Type a full expression with sin, cos, log, ln, roots, powers and factorials. |
+
 ## Developer Tools
 
 [Open the Developer Tools page](https://directory.milunir.com/developer-tools/)
@@ -90,37 +123,6 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Password, Passphrase and PIN Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-passphrase-and-pin-generator/) | `password-passphrase-and-pin-generator` | Make random passwords, word passphrases, pronounceable strings or numeric PINs, in batches of up to 50, each with its entropy in bits. |
 | [Random String Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/random-string-generator/) | `random-string-generator` | Make random strings in letters, digits, hex or with special characters, or blocked serial numbers like ABCDE-FGH23, with entropy in bits shown. |
 
-## Math Calculators
-
-[Open the Math Calculators page](https://directory.milunir.com/math-calculators/)
-
-### Geometry
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [Area and Perimeter Calculator](https://directory.milunir.com/math-calculators/geometry/area-and-perimeter-calculator/) | `area-and-perimeter-calculator` | Area, perimeter and diagonals of a square, rectangle, parallelogram, rhombus or trapezoid, with each formula worked through using your own lengths. |
-| [Distance and Midpoint Calculator](https://directory.milunir.com/math-calculators/geometry/distance-and-midpoint-calculator/) | `distance-and-midpoint-calculator` | Find the straight-line distance and midpoint between two points in 2D or 3D, with the exact radical form, plus the section point for any m:n ratio. |
-
-### Number Tools
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [Binomial Theorem and Pascal Triangle](https://directory.milunir.com/math-calculators/number-tools/binomial-theorem-and-pascal-triangle/) | `binomial-theorem-and-pascal-triangle` | Expand (ax + b)^n term by term, find any single term, list Pascal's triangle up to row 30, or get a multinomial coefficient such as 4!/(2!1!1!) = 12. |
-| [Factors, Prime Factorization and Prime Checker](https://directory.milunir.com/math-calculators/number-tools/factors-prime-factorization-and-prime-checker/) | `factors-prime-factorization-and-prime-checker` | Find every factor pair of a whole number, its prime factorization with exponents, and whether it is prime, perfect, even or odd. |
-| [GCF and LCM Calculator](https://directory.milunir.com/math-calculators/number-tools/gcf-and-lcm-calculator/) | `gcf-and-lcm-calculator` | Find the greatest common factor and least common multiple of 2 to 20 whole numbers, with Euclid's division steps and each number's prime factorization. |
-| [Number to Words Converter](https://directory.milunir.com/math-calculators/number-tools/number-to-words-converter/) | `number-to-words-converter` | Write any number up to 15 digits in English words using million or lakh and crore grouping, read words back as digits, or list each digit's place value. |
-| [Roman Numeral Converter](https://directory.milunir.com/math-calculators/number-tools/roman-numeral-converter/) | `roman-numeral-converter` | Turn any whole number from 1 to 3999 into Roman numerals, or read a numeral like MCMXCIV back as 1994, with each subtractive pair shown. |
-
-### Basic Math
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [Fraction Calculator](https://directory.milunir.com/math-calculators/basic-math/fraction-calculator/) | `fraction-calculator` | Add, subtract, multiply, divide or compare fractions and mixed numbers like 1 1/2, then see each step, the lowest-terms answer and its decimal. |
-| [Long Division and Long Arithmetic Calculator](https://directory.milunir.com/math-calculators/basic-math/long-division-and-long-arithmetic-calculator/) | `long-division-and-long-arithmetic-calculator` | Long division with the remainder, modulo and every bring-down step, plus long multiplication, addition and subtraction worked column by column. |
-| [Percentage Calculator](https://directory.milunir.com/math-calculators/basic-math/percentage-calculator/) | `percentage-calculator` | Find X% of Y, what percent one number is of another, percent change, percent difference, percent error, or the value before a markup. |
-| [Ratio and Proportion Calculator](https://directory.milunir.com/math-calculators/basic-math/ratio-and-proportion-calculator/) | `ratio-and-proportion-calculator` | Solve A : B = C : x by cross multiplication, reduce ratios like 12 : 16 to 3 : 4, and find unit rates, scale factors and golden ratio lengths. |
-| [Scientific Calculator](https://directory.milunir.com/math-calculators/basic-math/scientific-calculator/) | `scientific-calculator` | Type a full expression with sin, cos, log, ln, roots, powers and factorials. |
-
 ## Color Tools
 
 [Open the Color Tools page](https://directory.milunir.com/color-tools/)
@@ -130,6 +132,7 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | Tool | Slug | What it does |
 | --- | --- | --- |
 | [Color Blindness Simulator](https://directory.milunir.com/color-tools/color-converters/color-blindness-simulator/) | `color-blindness-simulator` | See how hex colors look with protanopia, deuteranopia, tritanopia or achromatopsia, using the Machado 2009 matrices, and spot palette pairs that merge. |
+| [Color Contrast Checker (WCAG)](https://directory.milunir.com/color-tools/color-converters/color-contrast-checker-wcag/) | `color-contrast-checker-wcag` | Check the WCAG 2.2 contrast ratio of a text and background color, see AA and AAA pass or fail for normal and large text, and get a passing text color. |
 | [Color Converter](https://directory.milunir.com/color-tools/color-converters/color-converter/) | `color-converter` | Paste one color code and read it in HEX, RGB, HSL, HSV and CMYK at once, with the working shown, e.g. |
 | [Color Distance Calculator](https://directory.milunir.com/color-tools/color-converters/color-distance-calculator/) | `color-distance-calculator` | Measure how far apart two colors are with CIEDE2000, CIE76 or plain RGB distance. |
 

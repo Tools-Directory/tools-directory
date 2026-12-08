@@ -15,7 +15,7 @@ Same code as the web pages, so the API and the page always agree. <b>No key. No 
 [![MCP server](https://img.shields.io/badge/MCP-remote%20server-6E56CF?style=flat-square)](#connect-an-ai-agent-mcp)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)](openapi.json)
 [![No API key](https://img.shields.io/badge/API%20key-not%20needed-2EA44F?style=flat-square)](#quick-start)
-[![Tools](https://img.shields.io/badge/tools-56%20live-0A7CFF?style=flat-square)](#tools)
+[![Tools](https://img.shields.io/badge/tools-59%20live-0A7CFF?style=flat-square)](#tools)
 [![CORS](https://img.shields.io/badge/CORS-open-555?style=flat-square)](#endpoints)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
@@ -201,7 +201,7 @@ Where your plan allows custom connectors (developer mode), add a connector with 
 ## Tools
 
 <!-- tool-count:start -->
-**56 tools** are live today, in 5 categories, with new ones added every day.
+**59 tools** are live today, in 5 categories, with new ones added every day.
 <!-- tool-count:end -->
 
 The table below lists each category. The full list, with every tool and its slug, is in **[TOOLS.md](TOOLS.md)**. Both refresh every day. The newest list is always [`GET /v1/tools`](https://api.tools-directory.workers.dev/v1/tools).
@@ -210,9 +210,9 @@ The table below lists each category. The full list, with every tool and its slug
 | Category | Tools | A few to try |
 | --- | ---: | --- |
 | [Text Tools](https://directory.milunir.com/text-tools/) | 18 | [ASCII Art Generator](https://directory.milunir.com/text-tools/fancy-text/ascii-art-generator/), [Case Converter](https://directory.milunir.com/text-tools/text-formatting/case-converter/), [Duplicate Remover](https://directory.milunir.com/text-tools/text-formatting/duplicate-remover/) |
+| [Math Calculators](https://directory.milunir.com/math-calculators/) | 14 | [Area and Perimeter Calculator](https://directory.milunir.com/math-calculators/geometry/area-and-perimeter-calculator/), [Binomial Theorem and Pascal Triangle](https://directory.milunir.com/math-calculators/number-tools/binomial-theorem-and-pascal-triangle/), [Distance and Midpoint Calculator](https://directory.milunir.com/math-calculators/geometry/distance-and-midpoint-calculator/) |
 | [Developer Tools](https://directory.milunir.com/developer-tools/) | 12 | [Base64 and Base-N Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/base64-and-base-n-encoder-and-decoder/), [Credit Card Validator](https://directory.milunir.com/developer-tools/generators-validators/credit-card-validator/), [HTML and XML Entity Encoder Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/html-and-xml-entity-encoder-decoder/) |
-| [Math Calculators](https://directory.milunir.com/math-calculators/) | 12 | [Area and Perimeter Calculator](https://directory.milunir.com/math-calculators/geometry/area-and-perimeter-calculator/), [Binomial Theorem and Pascal Triangle](https://directory.milunir.com/math-calculators/number-tools/binomial-theorem-and-pascal-triangle/), [Distance and Midpoint Calculator](https://directory.milunir.com/math-calculators/geometry/distance-and-midpoint-calculator/) |
-| [Color Tools](https://directory.milunir.com/color-tools/) | 9 | [Color Blindness Simulator](https://directory.milunir.com/color-tools/color-converters/color-blindness-simulator/), [Color Converter](https://directory.milunir.com/color-tools/color-converters/color-converter/), [Color Distance Calculator](https://directory.milunir.com/color-tools/color-converters/color-distance-calculator/) |
+| [Color Tools](https://directory.milunir.com/color-tools/) | 10 | [Color Blindness Simulator](https://directory.milunir.com/color-tools/color-converters/color-blindness-simulator/), [Color Contrast Checker (WCAG)](https://directory.milunir.com/color-tools/color-converters/color-contrast-checker-wcag/), [Color Converter](https://directory.milunir.com/color-tools/color-converters/color-converter/) |
 | [Unit Converters](https://directory.milunir.com/unit-converters/) | 5 | [Area Converter](https://directory.milunir.com/unit-converters/common-converters/area-converter/), [Currency Converter](https://directory.milunir.com/unit-converters/common-converters/currency-converter/), [Length Converter](https://directory.milunir.com/unit-converters/common-converters/length-converter/) |
 <!-- tool-table:end -->
 
