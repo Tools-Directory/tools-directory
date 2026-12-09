@@ -1,6 +1,6 @@
 # All tools
 
-59 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+60 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
@@ -8,7 +8,7 @@ This file is refreshed every day from the live tool list. The newest list is alw
 
 - [Text Tools](#text-tools) (18)
 - [Math Calculators](#math-calculators) (14)
-- [Developer Tools](#developer-tools) (12)
+- [Developer Tools](#developer-tools) (13)
 - [Color Tools](#color-tools) (10)
 - [Unit Converters](#unit-converters) (5)
 
@@ -122,6 +122,7 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Password Strength Checker](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-strength-checker/) | `password-strength-checker` | Check a password's entropy in bits and how long a guesser needs to try every combination, or work out entropy from length and character set. |
 | [Password, Passphrase and PIN Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-passphrase-and-pin-generator/) | `password-passphrase-and-pin-generator` | Make random passwords, word passphrases, pronounceable strings or numeric PINs, in batches of up to 50, each with its entropy in bits. |
 | [Random String Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/random-string-generator/) | `random-string-generator` | Make random strings in letters, digits, hex or with special characters, or blocked serial numbers like ABCDE-FGH23, with entropy in bits shown. |
+| [Text Encryption and Decryption](https://directory.milunir.com/developer-tools/passwords-and-hashes/text-encryption-and-decryption/) | `text-encryption-and-decryption` | Encrypt or decrypt text with AES-128, AES-192 or AES-256 in CBC mode using a hex key and IV, or work a small RSA example with every step. |
 
 ## Color Tools
 
