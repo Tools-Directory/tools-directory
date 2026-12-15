@@ -1,16 +1,17 @@
 # All tools
 
-60 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+66 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
 ## Categories
 
 - [Text Tools](#text-tools) (18)
-- [Math Calculators](#math-calculators) (14)
+- [Math Calculators](#math-calculators) (17)
 - [Developer Tools](#developer-tools) (13)
 - [Color Tools](#color-tools) (10)
 - [Unit Converters](#unit-converters) (5)
+- [Date Time Tools](#date-time-tools) (3)
 
 ## Text Tools
 
@@ -86,6 +87,14 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Percentage Calculator](https://directory.milunir.com/math-calculators/basic-math/percentage-calculator/) | `percentage-calculator` | Find X% of Y, what percent one number is of another, percent change, percent difference, percent error, or the value before a markup. |
 | [Ratio and Proportion Calculator](https://directory.milunir.com/math-calculators/basic-math/ratio-and-proportion-calculator/) | `ratio-and-proportion-calculator` | Solve A : B = C : x by cross multiplication, reduce ratios like 12 : 16 to 3 : 4, and find unit rates, scale factors and golden ratio lengths. |
 | [Scientific Calculator](https://directory.milunir.com/math-calculators/basic-math/scientific-calculator/) | `scientific-calculator` | Type a full expression with sin, cos, log, ln, roots, powers and factorials. |
+
+### Algebra
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Inequality Solver](https://directory.milunir.com/math-calculators/algebra/inequality-solver/) | `inequality-solver` | Solve linear, compound, absolute value, quadratic and rational inequalities. |
+| [Logarithm Calculator](https://directory.milunir.com/math-calculators/algebra/logarithm-calculator/) | `logarithm-calculator` | Find log base 10, natural log, log base 2 or a log in any base with change-of-base working, and turn a logarithm back into a number with antilog. |
+| [Matrix Calculator](https://directory.milunir.com/math-calculators/algebra/matrix-calculator/) | `matrix-calculator` | Multiply, add or subtract two matrices, or find the inverse, determinant, transpose, rank or power of one, up to 8 × 8, with the working shown. |
 
 ## Developer Tools
 
@@ -166,3 +175,15 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Length Converter](https://directory.milunir.com/unit-converters/common-converters/length-converter/) | `length-converter` | Convert lengths between 12 metric, imperial and astronomical units, or turn a height in feet and inches into centimeters, with exact factors. |
 | [Temperature Converter (with Oven Gas Mark)](https://directory.milunir.com/unit-converters/common-converters/temperature-converter-with-oven-gas-mark/) | `temperature-converter-with-oven-gas-mark` | Convert between Celsius, Fahrenheit, kelvin, Rankine and Réaumur, read a gas mark as °F and °C, and adjust fan oven settings by 20 °C. |
 | [Weight and Mass Converter](https://directory.milunir.com/unit-converters/common-converters/weight-and-mass-converter/) | `weight-and-mass-converter` | Convert weight and mass between 17 units, from micrograms and carats to stone, tons and troy ounces, or turn stone and pounds into kilograms. |
+
+## Date Time Tools
+
+[Open the Date Time Tools page](https://directory.milunir.com/date-time-tools/)
+
+### Calendars
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Calendar Converter (Hijri, Gregorian, Julian, Hebrew)](https://directory.milunir.com/date-time-tools/calendars/calendar-converter-hijri-gregorian-julian-hebrew/) | `calendar-converter-hijri-gregorian-julian-hebrew` | Convert a date between the Gregorian, Hijri, Julian and Hebrew calendars, or from a Julian Day Number, with the weekday and the day count shown. |
+| [Easter Date Calculator](https://directory.milunir.com/date-time-tools/calendars/easter-date-calculator/) | `easter-date-calculator` | Find the date of Easter Sunday for any year from 1583 to 4099, Western or Orthodox, plus Good Friday, Pentecost and a countdown in days. |
+| [Moon Phase Calendar](https://directory.milunir.com/date-time-tools/calendars/moon-phase-calendar/) | `moon-phase-calendar` | Find the moon phase for any date from 1900 to 2100, or list a whole month with the exact new, quarter and full moon times in your time zone. |
