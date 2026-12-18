@@ -1,6 +1,6 @@
 # All tools
 
-66 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+74 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
@@ -8,10 +8,10 @@ This file is refreshed every day from the live tool list. The newest list is alw
 
 - [Text Tools](#text-tools) (18)
 - [Math Calculators](#math-calculators) (17)
-- [Developer Tools](#developer-tools) (13)
+- [Developer Tools](#developer-tools) (16)
 - [Color Tools](#color-tools) (10)
+- [Date Time Tools](#date-time-tools) (8)
 - [Unit Converters](#unit-converters) (5)
-- [Date Time Tools](#date-time-tools) (3)
 
 ## Text Tools
 
@@ -117,6 +117,14 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Credit Card Validator](https://directory.milunir.com/developer-tools/generators-validators/credit-card-validator/) | `credit-card-validator` | Check a card number with the Luhn mod 10 rule, see the network from its first digits, and get the correct last digit. |
 | [UUID Generator](https://directory.milunir.com/developer-tools/generators-validators/uuid-generator/) | `uuid-generator` | Make random v4, time-ordered v7, v1 and name-based v5 UUIDs, ULIDs or NanoIDs, up to 100 at a time, and decode any UUID to read its version and timestamp. |
 
+### CSS Generators
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [CSS Flexbox Generator](https://directory.milunir.com/developer-tools/css-generators/css-flexbox-generator/) | `css-flexbox-generator` | Pick direction, justify-content, align-items, wrap and gap to get a ready flex container rule plus the same layout as Tailwind utility classes. |
+| [CSS Gradient Generator](https://directory.milunir.com/developer-tools/css-generators/css-gradient-generator/) | `css-gradient-generator` | Turn hex colours into linear, radial, conic or layered mesh gradient code, ready as CSS, an SVG file body or a Tailwind bg-[...] class with stop positions. |
+| [CSS Grid Generator](https://directory.milunir.com/developer-tools/css-generators/css-grid-generator/) | `css-grid-generator` | Pick columns, rows and gap to get a ready CSS grid rule with matching HTML. |
+
 ### Code Formatters
 
 | Tool | Slug | What it does |
@@ -162,6 +170,28 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Color Shades, Tints and Tones Generator](https://directory.milunir.com/color-tools/color-palettes/color-shades-tints-and-tones-generator/) | `color-shades-tints-and-tones-generator` | Mix any hex color toward black, white or gray in 2 to 20 steps, shift hue, saturation and lightness, or build a Tailwind 50–950 scale. |
 | [Skin, Hair and Eye Color Palettes](https://directory.milunir.com/color-tools/color-palettes/skin-hair-and-eye-color-palettes/) | `skin-hair-and-eye-color-palettes` | Match a skin, hair or eye hex code to the nearest of 35 reference swatches by CIE Lab ΔE, and copy each swatch code for paint or digital art. |
 
+## Date Time Tools
+
+[Open the Date Time Tools page](https://directory.milunir.com/date-time-tools/)
+
+### Date Calculators
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Age Calculator](https://directory.milunir.com/date-time-tools/date-calculators/age-calculator/) | `age-calculator` | Find your exact age in years, months and days on any date, the age gap between two birthdays, or the date you turn 65, with totals down to seconds. |
+| [Business Days Calculator](https://directory.milunir.com/date-time-tools/date-calculators/business-days-calculator/) | `business-days-calculator` | Count working days between two dates or add business days to a date, skipping weekends and your own holiday list. |
+| [Date Calculator (add, subtract, days between, days until)](https://directory.milunir.com/date-time-tools/date-calculators/date-calculator-add-subtract-days-between-days-until/) | `date-calculator-add-subtract-days-between-days-until` | Add or subtract days, weeks, months or years from a date, or count the days between two dates with a years-months-days split and Monday–Friday count. |
+| [Day of Year and Week Number Calculator](https://directory.milunir.com/date-time-tools/date-calculators/day-of-year-and-week-number-calculator/) | `day-of-year-and-week-number-calculator` | Find the day number (1–366) and ISO week of any date, turn a day number or week back into dates, and see a month-by-month day-of-year chart. |
+| [Retirement Date Calculator](https://directory.milunir.com/date-time-tools/date-calculators/retirement-date-calculator/) | `retirement-date-calculator` | Find your retirement date from date of birth and retirement age, with the Indian month-end rule, and count the days and weekdays left until it. |
+
+### Calendars
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Calendar Converter (Hijri, Gregorian, Julian, Hebrew)](https://directory.milunir.com/date-time-tools/calendars/calendar-converter-hijri-gregorian-julian-hebrew/) | `calendar-converter-hijri-gregorian-julian-hebrew` | Convert a date between the Gregorian, Hijri, Julian and Hebrew calendars, or from a Julian Day Number, with the weekday and the day count shown. |
+| [Easter Date Calculator](https://directory.milunir.com/date-time-tools/calendars/easter-date-calculator/) | `easter-date-calculator` | Find the date of Easter Sunday for any year from 1583 to 4099, Western or Orthodox, plus Good Friday, Pentecost and a countdown in days. |
+| [Moon Phase Calendar](https://directory.milunir.com/date-time-tools/calendars/moon-phase-calendar/) | `moon-phase-calendar` | Find the moon phase for any date from 1900 to 2100, or list a whole month with the exact new, quarter and full moon times in your time zone. |
+
 ## Unit Converters
 
 [Open the Unit Converters page](https://directory.milunir.com/unit-converters/)
@@ -175,15 +205,3 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Length Converter](https://directory.milunir.com/unit-converters/common-converters/length-converter/) | `length-converter` | Convert lengths between 12 metric, imperial and astronomical units, or turn a height in feet and inches into centimeters, with exact factors. |
 | [Temperature Converter (with Oven Gas Mark)](https://directory.milunir.com/unit-converters/common-converters/temperature-converter-with-oven-gas-mark/) | `temperature-converter-with-oven-gas-mark` | Convert between Celsius, Fahrenheit, kelvin, Rankine and Réaumur, read a gas mark as °F and °C, and adjust fan oven settings by 20 °C. |
 | [Weight and Mass Converter](https://directory.milunir.com/unit-converters/common-converters/weight-and-mass-converter/) | `weight-and-mass-converter` | Convert weight and mass between 17 units, from micrograms and carats to stone, tons and troy ounces, or turn stone and pounds into kilograms. |
-
-## Date Time Tools
-
-[Open the Date Time Tools page](https://directory.milunir.com/date-time-tools/)
-
-### Calendars
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [Calendar Converter (Hijri, Gregorian, Julian, Hebrew)](https://directory.milunir.com/date-time-tools/calendars/calendar-converter-hijri-gregorian-julian-hebrew/) | `calendar-converter-hijri-gregorian-julian-hebrew` | Convert a date between the Gregorian, Hijri, Julian and Hebrew calendars, or from a Julian Day Number, with the weekday and the day count shown. |
-| [Easter Date Calculator](https://directory.milunir.com/date-time-tools/calendars/easter-date-calculator/) | `easter-date-calculator` | Find the date of Easter Sunday for any year from 1583 to 4099, Western or Orthodox, plus Good Friday, Pentecost and a countdown in days. |
-| [Moon Phase Calendar](https://directory.milunir.com/date-time-tools/calendars/moon-phase-calendar/) | `moon-phase-calendar` | Find the moon phase for any date from 1900 to 2100, or list a whole month with the exact new, quarter and full moon times in your time zone. |
