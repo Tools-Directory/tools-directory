@@ -15,7 +15,7 @@ Same code as the web pages, so the API and the page always agree. <b>No key. No 
 [![MCP server](https://img.shields.io/badge/MCP-remote%20server-6E56CF?style=flat-square)](#connect-an-ai-agent-mcp)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)](openapi.json)
 [![No API key](https://img.shields.io/badge/API%20key-not%20needed-2EA44F?style=flat-square)](#quick-start)
-[![Tools](https://img.shields.io/badge/tools-74%20live-0A7CFF?style=flat-square)](#tools)
+[![Tools](https://img.shields.io/badge/tools-75%20live-0A7CFF?style=flat-square)](#tools)
 [![CORS](https://img.shields.io/badge/CORS-open-555?style=flat-square)](#endpoints)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
@@ -201,7 +201,7 @@ Where your plan allows custom connectors (developer mode), add a connector with 
 ## Tools
 
 <!-- tool-count:start -->
-**74 tools** are live today, in 6 categories, with new ones added every day.
+**75 tools** are live today, in 7 categories, with new ones added every day.
 <!-- tool-count:end -->
 
 The table below lists each category. The full list, with every tool and its slug, is in **[TOOLS.md](TOOLS.md)**. Both refresh every day. The newest list is always [`GET /v1/tools`](https://api.tools-directory.workers.dev/v1/tools).
@@ -215,6 +215,7 @@ The table below lists each category. The full list, with every tool and its slug
 | [Color Tools](https://directory.milunir.com/color-tools/) | 10 | [Color Blindness Simulator](https://directory.milunir.com/color-tools/color-converters/color-blindness-simulator/), [Color Contrast Checker (WCAG)](https://directory.milunir.com/color-tools/color-converters/color-contrast-checker-wcag/), [Color Converter](https://directory.milunir.com/color-tools/color-converters/color-converter/) |
 | [Date Time Tools](https://directory.milunir.com/date-time-tools/) | 8 | [Age Calculator](https://directory.milunir.com/date-time-tools/date-calculators/age-calculator/), [Business Days Calculator](https://directory.milunir.com/date-time-tools/date-calculators/business-days-calculator/), [Calendar Converter (Hijri, Gregorian, Julian, Hebrew)](https://directory.milunir.com/date-time-tools/calendars/calendar-converter-hijri-gregorian-julian-hebrew/) |
 | [Unit Converters](https://directory.milunir.com/unit-converters/) | 5 | [Area Converter](https://directory.milunir.com/unit-converters/common-converters/area-converter/), [Currency Converter](https://directory.milunir.com/unit-converters/common-converters/currency-converter/), [Length Converter](https://directory.milunir.com/unit-converters/common-converters/length-converter/) |
+| [Car Calculators](https://directory.milunir.com/car-calculators/) | 1 | [Power Converter (W, kW, HP, PS)](https://directory.milunir.com/car-calculators/engine-calculators/power-converter-w-kw-hp-ps/) |
 <!-- tool-table:end -->
 
 Browse every tool on the site: **[All tools →](https://directory.milunir.com/tools/)**

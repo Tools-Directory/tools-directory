@@ -1,6 +1,6 @@
 # All tools
 
-74 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+75 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
@@ -12,6 +12,7 @@ This file is refreshed every day from the live tool list. The newest list is alw
 - [Color Tools](#color-tools) (10)
 - [Date Time Tools](#date-time-tools) (8)
 - [Unit Converters](#unit-converters) (5)
+- [Car Calculators](#car-calculators) (1)
 
 ## Text Tools
 
@@ -205,3 +206,13 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Length Converter](https://directory.milunir.com/unit-converters/common-converters/length-converter/) | `length-converter` | Convert lengths between 12 metric, imperial and astronomical units, or turn a height in feet and inches into centimeters, with exact factors. |
 | [Temperature Converter (with Oven Gas Mark)](https://directory.milunir.com/unit-converters/common-converters/temperature-converter-with-oven-gas-mark/) | `temperature-converter-with-oven-gas-mark` | Convert between Celsius, Fahrenheit, kelvin, Rankine and Réaumur, read a gas mark as °F and °C, and adjust fan oven settings by 20 °C. |
 | [Weight and Mass Converter](https://directory.milunir.com/unit-converters/common-converters/weight-and-mass-converter/) | `weight-and-mass-converter` | Convert weight and mass between 17 units, from micrograms and carats to stone, tons and troy ounces, or turn stone and pounds into kilograms. |
+
+## Car Calculators
+
+[Open the Car Calculators page](https://directory.milunir.com/car-calculators/)
+
+### Engine Calculators
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Power Converter (W, kW, HP, PS)](https://directory.milunir.com/car-calculators/engine-calculators/power-converter-w-kw-hp-ps/) | `power-converter-w-kw-hp-ps` | Convert power between watts, kilowatts, megawatts, mechanical hp, metric PS or CV and BTU/h using NIST factors: 1 hp = 745.7 W and 1 PS = 735.5 W. |
