@@ -1,18 +1,70 @@
 # All tools
 
-75 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+77 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
 ## Categories
 
+- [Developer Tools](#developer-tools) (18)
 - [Text Tools](#text-tools) (18)
 - [Math Calculators](#math-calculators) (17)
-- [Developer Tools](#developer-tools) (16)
 - [Color Tools](#color-tools) (10)
 - [Date Time Tools](#date-time-tools) (8)
 - [Unit Converters](#unit-converters) (5)
 - [Car Calculators](#car-calculators) (1)
+
+## Developer Tools
+
+[Open the Developer Tools page](https://directory.milunir.com/developer-tools/)
+
+### Encoders Decoders
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Base64 and Base-N Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/base64-and-base-n-encoder-and-decoder/) | `base64-and-base-n-encoder-and-decoder` | Encode or decode Base64, URL-safe Base64, Base32, Base58, Ascii85 and hex from UTF-8 text. |
+| [HTML and XML Entity Encoder Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/html-and-xml-entity-encoder-decoder/) | `html-and-xml-entity-encoder-decoder` | Escape markup into character references such as &lt; and &amp;, or decode &copy;, &#169; and &#x20AC; back to symbols, with HTML or strict XML rules. |
+| [JWT Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/jwt-encoder-and-decoder/) | `jwt-encoder-and-decoder` | Decode a JSON Web Token into its header and claims, check an HS256 signature against a secret, or sign a JSON payload. |
+| [Morse Code Translator](https://directory.milunir.com/developer-tools/encoders-decoders/morse-code-translator/) | `morse-code-translator` | Turn English text into International Morse code or decode dots and dashes back to letters, with a per-letter table and the sending time at your WPM. |
+| [URL Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/url-encoder-and-decoder/) | `url-encoder-and-decoder` | Encode text for a URL or decode %XX codes back to text. |
+
+### Generators Validators
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Credit Card Validator](https://directory.milunir.com/developer-tools/generators-validators/credit-card-validator/) | `credit-card-validator` | Check a card number with the Luhn mod 10 rule, see the network from its first digits, and get the correct last digit. |
+| [UUID Generator](https://directory.milunir.com/developer-tools/generators-validators/uuid-generator/) | `uuid-generator` | Make random v4, time-ordered v7, v1 and name-based v5 UUIDs, ULIDs or NanoIDs, up to 100 at a time, and decode any UUID to read its version and timestamp. |
+
+### CSS Generators
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [CSS Flexbox Generator](https://directory.milunir.com/developer-tools/css-generators/css-flexbox-generator/) | `css-flexbox-generator` | Pick direction, justify-content, align-items, wrap and gap to get a ready flex container rule plus the same layout as Tailwind utility classes. |
+| [CSS Gradient Generator](https://directory.milunir.com/developer-tools/css-generators/css-gradient-generator/) | `css-gradient-generator` | Turn hex colours into linear, radial, conic or layered mesh gradient code, ready as CSS, an SVG file body or a Tailwind bg-[...] class with stop positions. |
+| [CSS Grid Generator](https://directory.milunir.com/developer-tools/css-generators/css-grid-generator/) | `css-grid-generator` | Pick columns, rows and gap to get a ready CSS grid rule with matching HTML. |
+
+### Code Formatters
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [HTML Validator](https://directory.milunir.com/developer-tools/code-formatters/html-validator/) | `html-validator` | Check HTML for unclosed or stray tags, end tags on void elements, duplicate ids, missing alt text and obsolete tags, with the line number of each problem. |
+| [SQL Formatter](https://directory.milunir.com/developer-tools/code-formatters/sql-formatter/) | `sql-formatter` | Lay out a SQL query with one clause per line and 2-space, 4-space or tab indents, or minify it to one line with comments removed and string literals kept. |
+
+### JSON and Data
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [JSON Diff](https://directory.milunir.com/developer-tools/json-and-data/json-diff/) | `json-diff` | Compare two JSON documents and list every added, removed or changed value by its JSON Pointer path. |
+| [JSON Schema Validator](https://directory.milunir.com/developer-tools/json-and-data/json-schema-validator/) | `json-schema-validator` | Paste JSON data and a JSON Schema to see whether it passes. |
+
+### Passwords and Hashes
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Password Strength Checker](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-strength-checker/) | `password-strength-checker` | Check a password's entropy in bits and how long a guesser needs to try every combination, or work out entropy from length and character set. |
+| [Password, Passphrase and PIN Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-passphrase-and-pin-generator/) | `password-passphrase-and-pin-generator` | Make random passwords, word passphrases, pronounceable strings or numeric PINs, in batches of up to 50, each with its entropy in bits. |
+| [Random String Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/random-string-generator/) | `random-string-generator` | Make random strings in letters, digits, hex or with special characters, or blocked serial numbers like ABCDE-FGH23, with entropy in bits shown. |
+| [Text Encryption and Decryption](https://directory.milunir.com/developer-tools/passwords-and-hashes/text-encryption-and-decryption/) | `text-encryption-and-decryption` | Encrypt or decrypt text with AES-128, AES-192 or AES-256 in CBC mode using a hex key and IV, or work a small RSA example with every step. |
 
 ## Text Tools
 
@@ -96,51 +148,6 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Inequality Solver](https://directory.milunir.com/math-calculators/algebra/inequality-solver/) | `inequality-solver` | Solve linear, compound, absolute value, quadratic and rational inequalities. |
 | [Logarithm Calculator](https://directory.milunir.com/math-calculators/algebra/logarithm-calculator/) | `logarithm-calculator` | Find log base 10, natural log, log base 2 or a log in any base with change-of-base working, and turn a logarithm back into a number with antilog. |
 | [Matrix Calculator](https://directory.milunir.com/math-calculators/algebra/matrix-calculator/) | `matrix-calculator` | Multiply, add or subtract two matrices, or find the inverse, determinant, transpose, rank or power of one, up to 8 × 8, with the working shown. |
-
-## Developer Tools
-
-[Open the Developer Tools page](https://directory.milunir.com/developer-tools/)
-
-### Encoders Decoders
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [Base64 and Base-N Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/base64-and-base-n-encoder-and-decoder/) | `base64-and-base-n-encoder-and-decoder` | Encode or decode Base64, URL-safe Base64, Base32, Base58, Ascii85 and hex from UTF-8 text. |
-| [HTML and XML Entity Encoder Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/html-and-xml-entity-encoder-decoder/) | `html-and-xml-entity-encoder-decoder` | Escape markup into character references such as &lt; and &amp;, or decode &copy;, &#169; and &#x20AC; back to symbols, with HTML or strict XML rules. |
-| [JWT Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/jwt-encoder-and-decoder/) | `jwt-encoder-and-decoder` | Decode a JSON Web Token into its header and claims, check an HS256 signature against a secret, or sign a JSON payload. |
-| [Morse Code Translator](https://directory.milunir.com/developer-tools/encoders-decoders/morse-code-translator/) | `morse-code-translator` | Turn English text into International Morse code or decode dots and dashes back to letters, with a per-letter table and the sending time at your WPM. |
-| [URL Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/url-encoder-and-decoder/) | `url-encoder-and-decoder` | Encode text for a URL or decode %XX codes back to text. |
-
-### Generators Validators
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [Credit Card Validator](https://directory.milunir.com/developer-tools/generators-validators/credit-card-validator/) | `credit-card-validator` | Check a card number with the Luhn mod 10 rule, see the network from its first digits, and get the correct last digit. |
-| [UUID Generator](https://directory.milunir.com/developer-tools/generators-validators/uuid-generator/) | `uuid-generator` | Make random v4, time-ordered v7, v1 and name-based v5 UUIDs, ULIDs or NanoIDs, up to 100 at a time, and decode any UUID to read its version and timestamp. |
-
-### CSS Generators
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [CSS Flexbox Generator](https://directory.milunir.com/developer-tools/css-generators/css-flexbox-generator/) | `css-flexbox-generator` | Pick direction, justify-content, align-items, wrap and gap to get a ready flex container rule plus the same layout as Tailwind utility classes. |
-| [CSS Gradient Generator](https://directory.milunir.com/developer-tools/css-generators/css-gradient-generator/) | `css-gradient-generator` | Turn hex colours into linear, radial, conic or layered mesh gradient code, ready as CSS, an SVG file body or a Tailwind bg-[...] class with stop positions. |
-| [CSS Grid Generator](https://directory.milunir.com/developer-tools/css-generators/css-grid-generator/) | `css-grid-generator` | Pick columns, rows and gap to get a ready CSS grid rule with matching HTML. |
-
-### Code Formatters
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [HTML Validator](https://directory.milunir.com/developer-tools/code-formatters/html-validator/) | `html-validator` | Check HTML for unclosed or stray tags, end tags on void elements, duplicate ids, missing alt text and obsolete tags, with the line number of each problem. |
-| [SQL Formatter](https://directory.milunir.com/developer-tools/code-formatters/sql-formatter/) | `sql-formatter` | Lay out a SQL query with one clause per line and 2-space, 4-space or tab indents, or minify it to one line with comments removed and string literals kept. |
-
-### Passwords and Hashes
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [Password Strength Checker](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-strength-checker/) | `password-strength-checker` | Check a password's entropy in bits and how long a guesser needs to try every combination, or work out entropy from length and character set. |
-| [Password, Passphrase and PIN Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/password-passphrase-and-pin-generator/) | `password-passphrase-and-pin-generator` | Make random passwords, word passphrases, pronounceable strings or numeric PINs, in batches of up to 50, each with its entropy in bits. |
-| [Random String Generator](https://directory.milunir.com/developer-tools/passwords-and-hashes/random-string-generator/) | `random-string-generator` | Make random strings in letters, digits, hex or with special characters, or blocked serial numbers like ABCDE-FGH23, with entropy in bits shown. |
-| [Text Encryption and Decryption](https://directory.milunir.com/developer-tools/passwords-and-hashes/text-encryption-and-decryption/) | `text-encryption-and-decryption` | Encrypt or decrypt text with AES-128, AES-192 or AES-256 in CBC mode using a hex key and IV, or work a small RSA example with every step. |
 
 ## Color Tools
 
