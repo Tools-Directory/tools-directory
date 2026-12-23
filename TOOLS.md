@@ -1,12 +1,12 @@
 # All tools
 
-77 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+79 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
 ## Categories
 
-- [Developer Tools](#developer-tools) (18)
+- [Developer Tools](#developer-tools) (20)
 - [Text Tools](#text-tools) (18)
 - [Math Calculators](#math-calculators) (17)
 - [Color Tools](#color-tools) (10)
@@ -55,7 +55,9 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | Tool | Slug | What it does |
 | --- | --- | --- |
 | [JSON Diff](https://directory.milunir.com/developer-tools/json-and-data/json-diff/) | `json-diff` | Compare two JSON documents and list every added, removed or changed value by its JSON Pointer path. |
+| [JSON Formatter and Validator](https://directory.milunir.com/developer-tools/json-and-data/json-formatter-and-validator/) | `json-formatter-and-validator` | Check JSON against the RFC 8259 grammar, see the line and column of the first error, then beautify with 2 or 4 spaces, minify it or list every path. |
 | [JSON Schema Validator](https://directory.milunir.com/developer-tools/json-and-data/json-schema-validator/) | `json-schema-validator` | Paste JSON data and a JSON Schema to see whether it passes. |
+| [Markdown Editor and Preview](https://directory.milunir.com/developer-tools/json-and-data/markdown-editor-and-preview/) | `markdown-editor-and-preview` | Turn Markdown into clean HTML, fix a .md file so it compiles as MDX, backslash-escape * _ $ and \| characters, or browse a six-topic syntax cheatsheet. |
 
 ### Passwords and Hashes
 

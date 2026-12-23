@@ -15,7 +15,7 @@ Same code as the web pages, so the API and the page always agree. <b>No key. No 
 [![MCP server](https://img.shields.io/badge/MCP-remote%20server-6E56CF?style=flat-square)](#connect-an-ai-agent-mcp)
 [![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI-3.1-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)](openapi.json)
 [![No API key](https://img.shields.io/badge/API%20key-not%20needed-2EA44F?style=flat-square)](#quick-start)
-[![Tools](https://img.shields.io/badge/tools-77%20live-0A7CFF?style=flat-square)](#tools)
+[![Tools](https://img.shields.io/badge/tools-79%20live-0A7CFF?style=flat-square)](#tools)
 [![CORS](https://img.shields.io/badge/CORS-open-555?style=flat-square)](#endpoints)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
@@ -201,7 +201,7 @@ Where your plan allows custom connectors (developer mode), add a connector with 
 ## Tools
 
 <!-- tool-count:start -->
-**77 tools** are live today, in 7 categories, with new ones added every day.
+**79 tools** are live today, in 7 categories, with new ones added every day.
 <!-- tool-count:end -->
 
 The table below lists each category. The full list, with every tool and its slug, is in **[TOOLS.md](TOOLS.md)**. Both refresh every day. The newest list is always [`GET /v1/tools`](https://api.tools-directory.workers.dev/v1/tools).
@@ -209,7 +209,7 @@ The table below lists each category. The full list, with every tool and its slug
 <!-- tool-table:start -->
 | Category | Tools | A few to try |
 | --- | ---: | --- |
-| [Developer Tools](https://directory.milunir.com/developer-tools/) | 18 | [Base64 and Base-N Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/base64-and-base-n-encoder-and-decoder/), [Credit Card Validator](https://directory.milunir.com/developer-tools/generators-validators/credit-card-validator/), [CSS Flexbox Generator](https://directory.milunir.com/developer-tools/css-generators/css-flexbox-generator/) |
+| [Developer Tools](https://directory.milunir.com/developer-tools/) | 20 | [Base64 and Base-N Encoder and Decoder](https://directory.milunir.com/developer-tools/encoders-decoders/base64-and-base-n-encoder-and-decoder/), [Credit Card Validator](https://directory.milunir.com/developer-tools/generators-validators/credit-card-validator/), [CSS Flexbox Generator](https://directory.milunir.com/developer-tools/css-generators/css-flexbox-generator/) |
 | [Text Tools](https://directory.milunir.com/text-tools/) | 18 | [ASCII Art Generator](https://directory.milunir.com/text-tools/fancy-text/ascii-art-generator/), [Case Converter](https://directory.milunir.com/text-tools/text-formatting/case-converter/), [Duplicate Remover](https://directory.milunir.com/text-tools/text-formatting/duplicate-remover/) |
 | [Math Calculators](https://directory.milunir.com/math-calculators/) | 17 | [Area and Perimeter Calculator](https://directory.milunir.com/math-calculators/geometry/area-and-perimeter-calculator/), [Binomial Theorem and Pascal Triangle](https://directory.milunir.com/math-calculators/number-tools/binomial-theorem-and-pascal-triangle/), [Distance and Midpoint Calculator](https://directory.milunir.com/math-calculators/geometry/distance-and-midpoint-calculator/) |
 | [Color Tools](https://directory.milunir.com/color-tools/) | 10 | [Color Blindness Simulator](https://directory.milunir.com/color-tools/color-converters/color-blindness-simulator/), [Color Contrast Checker (WCAG)](https://directory.milunir.com/color-tools/color-converters/color-contrast-checker-wcag/), [Color Converter](https://directory.milunir.com/color-tools/color-converters/color-converter/) |
