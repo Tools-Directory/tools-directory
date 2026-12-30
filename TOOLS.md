@@ -1,6 +1,6 @@
 # All tools
 
-79 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+83 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
@@ -9,8 +9,8 @@ This file is refreshed every day from the live tool list. The newest list is alw
 - [Developer Tools](#developer-tools) (20)
 - [Text Tools](#text-tools) (18)
 - [Math Calculators](#math-calculators) (17)
+- [Date Time Tools](#date-time-tools) (12)
 - [Color Tools](#color-tools) (10)
-- [Date Time Tools](#date-time-tools) (8)
 - [Unit Converters](#unit-converters) (5)
 - [Car Calculators](#car-calculators) (1)
 
@@ -151,6 +151,37 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Logarithm Calculator](https://directory.milunir.com/math-calculators/algebra/logarithm-calculator/) | `logarithm-calculator` | Find log base 10, natural log, log base 2 or a log in any base with change-of-base working, and turn a logarithm back into a number with antilog. |
 | [Matrix Calculator](https://directory.milunir.com/math-calculators/algebra/matrix-calculator/) | `matrix-calculator` | Multiply, add or subtract two matrices, or find the inverse, determinant, transpose, rank or power of one, up to 8 × 8, with the working shown. |
 
+## Date Time Tools
+
+[Open the Date Time Tools page](https://directory.milunir.com/date-time-tools/)
+
+### Date Calculators
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Age Calculator](https://directory.milunir.com/date-time-tools/date-calculators/age-calculator/) | `age-calculator` | Find your exact age in years, months and days on any date, the age gap between two birthdays, or the date you turn 65, with totals down to seconds. |
+| [Business Days Calculator](https://directory.milunir.com/date-time-tools/date-calculators/business-days-calculator/) | `business-days-calculator` | Count working days between two dates or add business days to a date, skipping weekends and your own holiday list. |
+| [Date Calculator (add, subtract, days between, days until)](https://directory.milunir.com/date-time-tools/date-calculators/date-calculator-add-subtract-days-between-days-until/) | `date-calculator-add-subtract-days-between-days-until` | Add or subtract days, weeks, months or years from a date, or count the days between two dates with a years-months-days split and Monday–Friday count. |
+| [Day of Year and Week Number Calculator](https://directory.milunir.com/date-time-tools/date-calculators/day-of-year-and-week-number-calculator/) | `day-of-year-and-week-number-calculator` | Find the day number (1–366) and ISO week of any date, turn a day number or week back into dates, and see a month-by-month day-of-year chart. |
+| [Retirement Date Calculator](https://directory.milunir.com/date-time-tools/date-calculators/retirement-date-calculator/) | `retirement-date-calculator` | Find your retirement date from date of birth and retirement age, with the Indian month-end rule, and count the days and weekdays left until it. |
+
+### Calendars
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Calendar Converter (Hijri, Gregorian, Julian, Hebrew)](https://directory.milunir.com/date-time-tools/calendars/calendar-converter-hijri-gregorian-julian-hebrew/) | `calendar-converter-hijri-gregorian-julian-hebrew` | Convert a date between the Gregorian, Hijri, Julian and Hebrew calendars, or from a Julian Day Number, with the weekday and the day count shown. |
+| [Easter Date Calculator](https://directory.milunir.com/date-time-tools/calendars/easter-date-calculator/) | `easter-date-calculator` | Find the date of Easter Sunday for any year from 1583 to 4099, Western or Orthodox, plus Good Friday, Pentecost and a countdown in days. |
+| [Moon Phase Calendar](https://directory.milunir.com/date-time-tools/calendars/moon-phase-calendar/) | `moon-phase-calendar` | Find the moon phase for any date from 1900 to 2100, or list a whole month with the exact new, quarter and full moon times in your time zone. |
+
+### Time Calculators
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Time Calculator and Time Duration Calculator](https://directory.milunir.com/date-time-tools/time-calculators/time-calculator-and-time-duration-calculator/) | `time-calculator-and-time-duration-calculator` | Add or subtract hours and minutes from a clock time, find the hours between two times minus a break, or add h:mm:ss durations together. |
+| [Time Zone Converter and Meeting Planner](https://directory.milunir.com/date-time-tools/time-calculators/time-zone-converter-and-meeting-planner/) | `time-zone-converter-and-meeting-planner` | Convert a clock time between 26 world zones on a chosen date, with US, EU, Australian and New Zealand daylight-saving dates, or find shared work hours. |
+| [Work Hours and Timesheet Calculator](https://directory.milunir.com/date-time-tools/time-calculators/work-hours-and-timesheet-calculator/) | `work-hours-and-timesheet-calculator` | Add up hours worked from clock-in and clock-out times, take off unpaid lunch breaks, handle night shifts and see weekly overtime in hours and minutes. |
+| [World Clock](https://directory.milunir.com/date-time-tools/time-calculators/world-clock/) | `world-clock` | Pick a time and date in one city and see the same moment in 12 major cities, with UTC offsets and daylight saving applied for that exact day. |
+
 ## Color Tools
 
 [Open the Color Tools page](https://directory.milunir.com/color-tools/)
@@ -179,28 +210,6 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Color Palette and Scheme Generator](https://directory.milunir.com/color-tools/color-palettes/color-palette-and-scheme-generator/) | `color-palette-and-scheme-generator` | Build complementary, analogous, triadic, tetradic, square or monochromatic palettes from one hex code and export them as CSS variables, SCSS or JSON. |
 | [Color Shades, Tints and Tones Generator](https://directory.milunir.com/color-tools/color-palettes/color-shades-tints-and-tones-generator/) | `color-shades-tints-and-tones-generator` | Mix any hex color toward black, white or gray in 2 to 20 steps, shift hue, saturation and lightness, or build a Tailwind 50–950 scale. |
 | [Skin, Hair and Eye Color Palettes](https://directory.milunir.com/color-tools/color-palettes/skin-hair-and-eye-color-palettes/) | `skin-hair-and-eye-color-palettes` | Match a skin, hair or eye hex code to the nearest of 35 reference swatches by CIE Lab ΔE, and copy each swatch code for paint or digital art. |
-
-## Date Time Tools
-
-[Open the Date Time Tools page](https://directory.milunir.com/date-time-tools/)
-
-### Date Calculators
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [Age Calculator](https://directory.milunir.com/date-time-tools/date-calculators/age-calculator/) | `age-calculator` | Find your exact age in years, months and days on any date, the age gap between two birthdays, or the date you turn 65, with totals down to seconds. |
-| [Business Days Calculator](https://directory.milunir.com/date-time-tools/date-calculators/business-days-calculator/) | `business-days-calculator` | Count working days between two dates or add business days to a date, skipping weekends and your own holiday list. |
-| [Date Calculator (add, subtract, days between, days until)](https://directory.milunir.com/date-time-tools/date-calculators/date-calculator-add-subtract-days-between-days-until/) | `date-calculator-add-subtract-days-between-days-until` | Add or subtract days, weeks, months or years from a date, or count the days between two dates with a years-months-days split and Monday–Friday count. |
-| [Day of Year and Week Number Calculator](https://directory.milunir.com/date-time-tools/date-calculators/day-of-year-and-week-number-calculator/) | `day-of-year-and-week-number-calculator` | Find the day number (1–366) and ISO week of any date, turn a day number or week back into dates, and see a month-by-month day-of-year chart. |
-| [Retirement Date Calculator](https://directory.milunir.com/date-time-tools/date-calculators/retirement-date-calculator/) | `retirement-date-calculator` | Find your retirement date from date of birth and retirement age, with the Indian month-end rule, and count the days and weekdays left until it. |
-
-### Calendars
-
-| Tool | Slug | What it does |
-| --- | --- | --- |
-| [Calendar Converter (Hijri, Gregorian, Julian, Hebrew)](https://directory.milunir.com/date-time-tools/calendars/calendar-converter-hijri-gregorian-julian-hebrew/) | `calendar-converter-hijri-gregorian-julian-hebrew` | Convert a date between the Gregorian, Hijri, Julian and Hebrew calendars, or from a Julian Day Number, with the weekday and the day count shown. |
-| [Easter Date Calculator](https://directory.milunir.com/date-time-tools/calendars/easter-date-calculator/) | `easter-date-calculator` | Find the date of Easter Sunday for any year from 1583 to 4099, Western or Orthodox, plus Good Friday, Pentecost and a countdown in days. |
-| [Moon Phase Calendar](https://directory.milunir.com/date-time-tools/calendars/moon-phase-calendar/) | `moon-phase-calendar` | Find the moon phase for any date from 1900 to 2100, or list a whole month with the exact new, quarter and full moon times in your time zone. |
 
 ## Unit Converters
 
