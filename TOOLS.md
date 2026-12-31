@@ -1,6 +1,6 @@
 # All tools
 
-83 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+88 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
@@ -11,7 +11,7 @@ This file is refreshed every day from the live tool list. The newest list is alw
 - [Math Calculators](#math-calculators) (17)
 - [Date Time Tools](#date-time-tools) (12)
 - [Color Tools](#color-tools) (10)
-- [Unit Converters](#unit-converters) (5)
+- [Unit Converters](#unit-converters) (10)
 - [Car Calculators](#car-calculators) (1)
 
 ## Developer Tools
@@ -224,6 +224,16 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Length Converter](https://directory.milunir.com/unit-converters/common-converters/length-converter/) | `length-converter` | Convert lengths between 12 metric, imperial and astronomical units, or turn a height in feet and inches into centimeters, with exact factors. |
 | [Temperature Converter (with Oven Gas Mark)](https://directory.milunir.com/unit-converters/common-converters/temperature-converter-with-oven-gas-mark/) | `temperature-converter-with-oven-gas-mark` | Convert between Celsius, Fahrenheit, kelvin, Rankine and Réaumur, read a gas mark as °F and °C, and adjust fan oven settings by 20 °C. |
 | [Weight and Mass Converter](https://directory.milunir.com/unit-converters/common-converters/weight-and-mass-converter/) | `weight-and-mass-converter` | Convert weight and mass between 17 units, from micrograms and carats to stone, tons and troy ounces, or turn stone and pounds into kilograms. |
+
+### Size Converters
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Bra Size Calculator](https://directory.milunir.com/unit-converters/size-converters/bra-size-calculator/) | `bra-size-calculator` | Find your bra size from underbust and bust in inches or cm. |
+| [Clothing Size Converter](https://directory.milunir.com/unit-converters/size-converters/clothing-size-converter/) | `clothing-size-converter` | Convert dress sizes between US, UK, EU, Italy and Japan, and turn collar, waist, head and hand measurements into shirt, jeans, hat and glove sizes. |
+| [Hat Size Calculator](https://directory.milunir.com/unit-converters/size-converters/hat-size-calculator/) | `hat-size-calculator` | Turn your head circumference in cm or inches into a US fitted cap size, UK size, EU size and S to XXL letter size. |
+| [Ring Size Converter](https://directory.milunir.com/unit-converters/size-converters/ring-size-converter/) | `ring-size-converter` | Convert a ring size between US numbers, UK letters, EU, Japan, India and Swiss sizes, or from a finger measurement in mm. |
+| [Shoe Size Converter](https://directory.milunir.com/unit-converters/size-converters/shoe-size-converter/) | `shoe-size-converter` | Convert shoe sizes between US men's, US women's, UK, EU and Japanese cm scales, with the foot length each size implies and the nearest half size. |
 
 ## Car Calculators
 
