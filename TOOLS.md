@@ -1,6 +1,6 @@
 # All tools
 
-88 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
+89 tools are live today. Every one runs from the [JSON API](README.md#endpoints) and the [MCP server](README.md#connect-an-ai-agent-mcp) under its slug.
 
 This file is refreshed every day from the live tool list. The newest list is always `GET https://api.tools-directory.workers.dev/v1/tools`.
 
@@ -9,7 +9,7 @@ This file is refreshed every day from the live tool list. The newest list is alw
 - [Developer Tools](#developer-tools) (20)
 - [Text Tools](#text-tools) (18)
 - [Math Calculators](#math-calculators) (17)
-- [Date Time Tools](#date-time-tools) (12)
+- [Date Time Tools](#date-time-tools) (13)
 - [Color Tools](#color-tools) (10)
 - [Unit Converters](#unit-converters) (10)
 - [Car Calculators](#car-calculators) (1)
@@ -172,6 +172,12 @@ This file is refreshed every day from the live tool list. The newest list is alw
 | [Calendar Converter (Hijri, Gregorian, Julian, Hebrew)](https://directory.milunir.com/date-time-tools/calendars/calendar-converter-hijri-gregorian-julian-hebrew/) | `calendar-converter-hijri-gregorian-julian-hebrew` | Convert a date between the Gregorian, Hijri, Julian and Hebrew calendars, or from a Julian Day Number, with the weekday and the day count shown. |
 | [Easter Date Calculator](https://directory.milunir.com/date-time-tools/calendars/easter-date-calculator/) | `easter-date-calculator` | Find the date of Easter Sunday for any year from 1583 to 4099, Western or Orthodox, plus Good Friday, Pentecost and a countdown in days. |
 | [Moon Phase Calendar](https://directory.milunir.com/date-time-tools/calendars/moon-phase-calendar/) | `moon-phase-calendar` | Find the moon phase for any date from 1900 to 2100, or list a whole month with the exact new, quarter and full moon times in your time zone. |
+
+### Timers
+
+| Tool | Slug | What it does |
+| --- | --- | --- |
+| [Pomodoro Timer](https://directory.milunir.com/date-time-tools/timers/pomodoro-timer/) | `pomodoro-timer` | Plan a Pomodoro session: pick 25/5, 50/10 or your own block lengths and see every focus block and break with clock times and when the session ends. |
 
 ### Time Calculators
 
